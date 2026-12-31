@@ -1,0 +1,2758 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Maruti & Kaveri’s engagement invitation</title>
+<meta name="claude:search" content="Animated traditional Indian engagement invitation for Maruti and Kaveri in Kittur. Guests open temple doors, scroll through a lamp-lit 3D temple and mandap where the couple exchange garlands and rings with a close-up hand zoom, see a countdown and venue, play music and share on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rozha+One&family=Noto+Serif+Kannada:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fg:#fff3dc;--fg-muted:#dfc4a0;--gold:#e8b64c;--gold-hi:#ffe7a6;--gold-lo:#9d6516;
+  --sp-green:#1db954;--sp-bg:rgba(18,12,18,.90);--card-bg:rgba(28,8,20,.82);
+  color-scheme:dark;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}*{box-sizing:border-box}
+body{margin:0;background:#1a0716;color:var(--fg);font:16px/1.65 'Plus Jakarta Sans','Noto Serif Kannada',serif;text-align:center;overflow-x:clip;-webkit-font-smoothing:antialiased}
+#gl,.veil{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+.veil{background:linear-gradient(#12030d99,transparent 22%,transparent 68%,#12030dcc);pointer-events:none}
+h1,h2,.d{font-family:'Rozha One','Noto Serif Kannada',serif;font-weight:400;line-height:1.18;margin:.15em 0}
+h1,.nm,.date-num{background:linear-gradient(180deg,#fff9de 0%,#f5c55a 52%,#b97a1c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-size:clamp(3.2rem,14vw,6.2rem);letter-spacing:.01em}
+h2{font-size:clamp(1.65rem,5.5vw,2.45rem);color:var(--gold-hi)}
+
+button,.btn{
+  font:600 .95rem 'Plus Jakarta Sans','Noto Serif Kannada',serif;
+  border:1px solid rgba(255,230,168,.75);
+  background:linear-gradient(135deg,#ffe296 0%,#d99826 55%,#b87414 100%);
+  color:#26070f;border-radius:999px;padding:.76em 1.45em;cursor:pointer;
+  text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  margin:5px;box-shadow:0 8px 22px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.55);
+  transition:transform .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s,background .24s,border-color .24s
+}
+button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,193,77,.35),inset 0 1px 0 rgba(255,255,255,.7)}
+button:active,.btn:active{transform:translateY(0) scale(.98)}
+.btn-ghost{
+  background:rgba(255,230,168,.08);color:var(--gold-hi);
+  border:1px solid rgba(232,182,76,.48);
+  box-shadow:0 6px 18px rgba(0,0,0,.28);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)
+}
+.btn-ghost:hover{background:rgba(232,182,76,.18);border-color:var(--gold-hi);box-shadow:0 10px 24px rgba(232,182,76,.22)}
+.btn-wa{
+  background:linear-gradient(135deg,#2ce06e 0%,#1db954 55%,#128c3d 100%);
+  border-color:rgba(176,255,204,.65);color:#04200e
+}
+.btn-wa:hover{box-shadow:0 12px 28px rgba(29,185,84,.38),inset 0 1px 0 rgba(255,255,255,.65)}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+
+/* ================= ROYAL SCULPTED TEMPLE DOORS (#gate) ================= */
+#gate{
+  position:fixed;inset:0;z-index:40;perspective:1900px;perspective-origin:50% 48%;
+  background:radial-gradient(circle at 50% 50%,rgba(255,205,112,.14),transparent 62%);
+  transition:visibility 0s 2.9s,opacity .65s 2.25s ease-out;overflow:hidden
+}
+#gate.open{visibility:hidden;opacity:0;pointer-events:none}
+
+/* Festive Top Toran & Carved Lintel */
+#gate-lintel{
+  position:absolute;top:0;left:0;right:0;height:68px;z-index:6;pointer-events:none;
+  background:linear-gradient(180deg,#1a0505 0%,#360d09 64%,rgba(54,13,9,0) 100%);
+  border-bottom:3px solid rgba(232,182,76,.65);
+  box-shadow:0 12px 32px rgba(0,0,0,.78);
+  transition:transform 1.35s cubic-bezier(.65,0,.2,1) .15s,opacity 1.05s ease .25s
+}
+#gate-lintel svg{width:100%;height:78px;display:block;filter:drop-shadow(0 6px 10px rgba(0,0,0,.65))}
+#gate.open #gate-lintel{transform:translateY(-115%);opacity:0}
+
+/* Radiant Golden Temple Seam Light */
+#gate-beam{
+  position:absolute;top:0;bottom:0;left:50%;width:6px;transform:translateX(-50%);z-index:3;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,236,178,.15),rgba(255,220,126,.95) 45%,rgba(255,176,58,.9) 55%,rgba(255,236,178,.15));
+  box-shadow:0 0 28px 6px rgba(255,198,84,.65),0 0 85px 18px rgba(255,148,38,.42);
+  opacity:.35;transition:width .48s ease,opacity .75s ease,box-shadow .5s ease
+}
+#gate.unlocking #gate-beam{opacity:1;width:18px;box-shadow:0 0 60px 18px rgba(255,214,116,.95),0 0 150px 44px rgba(255,156,42,.68)}
+#gate.open #gate-beam{width:54vw;opacity:0;transition:width 1.4s ease,opacity 1.3s ease .2s}
+
+/* Golden Burst Shockwave on Tap */
+#gate-burst{
+  position:absolute;left:50%;top:50%;width:196px;height:196px;border-radius:50%;
+  transform:translate(-50%,-50%) scale(.75);z-index:7;pointer-events:none;opacity:0;
+  border:2px solid var(--gold-hi);
+  box-shadow:0 0 48px rgba(255,214,112,.92),inset 0 0 32px rgba(255,214,112,.6)
+}
+#gate.unlocking #gate-burst,#gate.open #gate-burst{animation:burstWave 1.15s cubic-bezier(.15,.85,.25,1) forwards}
+@keyframes burstWave{
+  0%{opacity:.95;transform:translate(-50%,-50%) scale(.85)}
+  100%{opacity:0;transform:translate(-50%,-50%) scale(3.3)}
+}
+
+/* Sculpted 3D Rosewood Temple Door Leaves */
+.door{
+  position:absolute;top:0;bottom:0;width:50.25%;z-index:4;
+  transform-style:preserve-3d;will-change:transform;
+  background:
+    radial-gradient(ellipse at 50% 48%,rgba(120,42,18,.24),transparent 68%),
+    linear-gradient(180deg,rgba(10,2,2,.68) 0%,transparent 16%,transparent 84%,rgba(8,2,2,.82) 100%),
+    repeating-linear-gradient(90deg,#240705 0 3px,#3a1009 8px 26px,#2c0b07 34px 48px,#47150c 56px 68px);
+  box-shadow:inset 0 0 110px rgba(0,0,0,.92),inset 0 0 0 10px #2b0a06,inset 0 0 0 13px rgba(232,182,76,.62),0 0 60px rgba(0,0,0,.85);
+  transition:transform 2.55s cubic-bezier(.62,.02,.18,1),filter 2.2s ease
+}
+.door.l{left:0;transform-origin:left center;border-right:4px solid #c98d28}
+.door.r{right:0;transform-origin:right center;border-left:4px solid #c98d28}
+
+/* 3D Door Slab Thickness Edge */
+.door::after{
+  content:'';position:absolute;top:0;bottom:0;width:28px;pointer-events:none;
+  background:linear-gradient(180deg,#5b2010,#9a6318 48%,#46160a 100%);
+  box-shadow:inset 0 0 8px rgba(0,0,0,.7)
+}
+.door.l::after{right:-4px;transform-origin:right center;transform:rotateY(90deg)}
+.door.r::after{left:-4px;transform-origin:left center;transform:rotateY(-90deg)}
+
+/* Unlatch tremor before wide 3D swing */
+#gate.unlocking .door.l{transform:rotateY(-4.5deg)}
+#gate.unlocking .door.r{transform:rotateY(4.5deg)}
+#gate.open .door.l{transform:rotateY(-112deg);filter:brightness(.65)}
+#gate.open .door.r{transform:rotateY(112deg);filter:brightness(.65)}
+
+/* Carved Inner Temple Panel Framing */
+.door-frame{
+  position:absolute;inset:clamp(74px,11vh,108px) clamp(16px,3.6vw,44px) clamp(24px,5vh,48px);
+  border:2px solid rgba(232,182,76,.55);border-radius:10px;
+  box-shadow:inset 0 0 0 6px rgba(24,5,4,.85),inset 0 0 0 7px rgba(232,182,76,.32),inset 0 0 42px rgba(0,0,0,.72);
+  display:flex;flex-direction:column;justify-content:space-between;padding:clamp(12px,2.2vh,22px) clamp(10px,2vw,20px);gap:14px
+}
+.stud-row{
+  display:flex;justify-content:space-around;align-items:center;padding:4px 0;
+  border-top:1px solid rgba(232,182,76,.22);border-bottom:1px solid rgba(232,182,76,.22)
+}
+.stud{
+  width:clamp(11px,1.8vw,16px);height:clamp(11px,1.8vw,16px);border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#fff2be 0%,#df9f32 45%,#693b08 82%,#2a1102 100%);
+  box-shadow:0 3px 6px rgba(0,0,0,.8),0 0 0 1.5px rgba(45,14,4,.9)
+}
+
+/* Recessed Arched Temple Carving */
+.door-arch{
+  flex:1;position:relative;border-radius:120px 120px 10px 10px;
+  border:1.5px solid rgba(232,182,76,.48);
+  background:
+    radial-gradient(circle at 50% 42%,rgba(232,182,76,.12),transparent 58%),
+    linear-gradient(180deg,rgba(14,3,3,.75),rgba(44,13,8,.55) 50%,rgba(14,3,3,.8));
+  box-shadow:inset 0 12px 28px rgba(0,0,0,.85),0 2px 0 rgba(255,215,130,.16);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;overflow:hidden
+}
+.lotus-carve{width:min(130px,62%);height:auto;opacity:.82;filter:drop-shadow(0 4px 10px rgba(0,0,0,.85))}
+
+/* Brass Temple Ring Knocker */
+.knocker{
+  position:absolute;top:52%;transform:translateY(-50%);width:48px;height:74px;z-index:5;pointer-events:none;
+  display:flex;flex-direction:column;align-items:center
+}
+.door.l .knocker{right:clamp(12px,3vw,34px)}
+.door.r .knocker{left:clamp(12px,3vw,34px)}
+.knocker-plate{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#fff0b8,#d59326 55%,#5b3207 100%);
+  border:2px solid #ffe49c;box-shadow:0 6px 14px rgba(0,0,0,.85)
+}
+.knocker-ring{
+  width:36px;height:36px;margin-top:-10px;border-radius:50%;
+  border:5px solid #e6a938;
+  box-shadow:0 6px 12px rgba(0,0,0,.78),inset 0 2px 4px rgba(255,244,198,.65);
+  transform-origin:top center;transition:transform .35s cubic-bezier(.3,1.5,.5,1)
+}
+#gate.unlocking .knocker-ring{animation:knockerSwing .55s ease-in-out}
+@keyframes knockerSwing{0%,100%{transform:rotate(0)}30%{transform:rotate(16deg)}65%{transform:rotate(-12deg)}}
+
+/* Royal Animated Center Seal Button */
+#seal{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:8;
+  width:clamp(168px,36vw,210px);height:clamp(168px,36vw,210px);border-radius:50%;margin:0;padding:12px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  background:radial-gradient(circle at 35% 28%,#fff2c2 0%,#f0bc4d 38%,#b67214 78%,#6e3d08 100%);
+  color:#2b070d;border:5px double #3d090e;
+  box-shadow:0 0 0 6px rgba(232,182,76,.26),0 18px 46px rgba(0,0,0,.85),0 0 42px rgba(255,196,78,.42),inset 0 2px 10px rgba(255,255,255,.72);
+  animation:sealBreath 2.6s ease-in-out infinite;
+  transition:transform .45s cubic-bezier(.3,1.4,.4,1),opacity .45s ease
+}
+#seal::before{
+  content:'';position:absolute;inset:-14px;border-radius:50%;pointer-events:none;
+  border:1.5px dashed rgba(255,228,150,.72);animation:spinSlow 22s linear infinite
+}
+#seal::after{
+  content:'';position:absolute;inset:8px;border-radius:50%;pointer-events:none;
+  border:1px solid rgba(58,10,14,.55)
+}
+#seal .seal-om{font-size:.78rem;letter-spacing:.12em;font-weight:700;color:#4a1012;opacity:.9}
+#seal .seal-mk{font:400 clamp(1.65rem,4.5vw,2.05rem)/1.08 'Rozha One',serif;color:#27060b;text-shadow:0 1px 0 rgba(255,244,200,.7)}
+#seal .seal-cta{
+  margin-top:4px;font:700 .72rem/1.2 'Plus Jakarta Sans','Noto Serif Kannada',sans-serif;
+  text-transform:uppercase;letter-spacing:.08em;padding:4px 11px;border-radius:999px;
+  background:rgba(43,7,13,.88);color:#ffe8ab;box-shadow:0 2px 8px rgba(0,0,0,.35)
+}
+#seal:hover{transform:translate(-50%,-50%) scale(1.05)}
+#gate.unlocking #seal{transform:translate(-50%,-50%) scale(1.16) rotate(12deg);opacity:0;pointer-events:none}
+#gate.open #seal{opacity:0;transform:translate(-50%,-50%) scale(.6);pointer-events:none}
+@keyframes sealBreath{
+  0%,100%{box-shadow:0 0 0 6px rgba(232,182,76,.22),0 18px 46px rgba(0,0,0,.85),0 0 36px rgba(255,196,78,.38),inset 0 2px 10px rgba(255,255,255,.72)}
+  50%{box-shadow:0 0 0 18px rgba(232,182,76,.14),0 18px 46px rgba(0,0,0,.85),0 0 64px rgba(255,204,92,.65),inset 0 2px 10px rgba(255,255,255,.72)}
+}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+
+/* ================= SCROLL FILM & OVERLAY STAGE ================= */
+.film{height:940vh}
+.stage{position:sticky;top:env(safe-area-inset-top,0px);height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;padding:52px 12px 108px;text-shadow:0 2px 12px #000}
+#title{margin-bottom:auto;text-shadow:none;filter:drop-shadow(0 4px 14px #000)}
+.nm{font:clamp(3rem,13vw,6rem)/1.15 'Rozha One','Noto Serif Kannada',serif}
+.amp{font-size:2rem;line-height:1;color:var(--gold)}
+
+/* Enhanced End-of-Film Summary Card (#info) */
+#info{
+  position:absolute;top:clamp(74px,11vh,108px);left:16px;right:16px;max-width:440px;margin:auto;
+  padding:20px 22px;border:1px solid rgba(232,182,76,.62);border-radius:24px;
+  background:linear-gradient(160deg,rgba(46,12,28,.90),rgba(18,5,13,.94));
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  box-shadow:0 22px 48px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,230,168,.35);
+  opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;transform:translateY(10px)
+}
+#info.show{transform:translateY(0)}
+#info .info-badge{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:#2b0710;background:linear-gradient(135deg,#ffe296,#d89624);
+  padding:3px 12px;border-radius:999px;margin-bottom:6px
+}
+#info .d{font-size:1.95rem;color:var(--gold-hi);margin:2px 0 8px}
+#info .info-meta{display:flex;flex-direction:column;gap:4px;font-size:.92rem;color:var(--fg)}
+#info .info-meta span{color:var(--fg-muted);font-size:.86rem}
+#info .info-hint{margin-top:10px;padding-top:8px;border-top:1px solid rgba(232,182,76,.22);font-size:.76rem;color:var(--gold);letter-spacing:.04em}
+
+#cap{margin-top:auto;font-size:clamp(1.25rem,4.6vw,1.95rem);transition:opacity .35s,transform .35s}
+.bar{width:min(260px,70%);height:4px;background:rgba(255,255,255,.18);border-radius:999px;overflow:hidden;margin-bottom:6px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#ffd57a,#ff9d2e);border-radius:999px}
+
+/* ================= UPGRADED INFORMATION SECTIONS UI/UX ================= */
+.info-wrap{position:relative;z-index:2;padding:10px 14px 156px;max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+section.s{width:100%;margin:0;padding:0}
+.card{
+  position:relative;width:100%;padding:clamp(28px,5vw,44px) clamp(18px,4.5vw,34px);
+  background:linear-gradient(168deg,rgba(46,13,29,.88) 0%,rgba(20,6,15,.94) 100%);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border:1px solid rgba(232,182,76,.46);border-radius:28px;
+  box-shadow:0 26px 54px rgba(0,0,0,.62),inset 0 1px 0 rgba(255,234,174,.28),inset 0 0 0 6px rgba(18,5,13,.82),inset 0 0 0 7px rgba(232,182,76,.22);
+  overflow:hidden
+}
+.card::before{
+  content:'';position:absolute;top:0;left:18%;right:18%;height:2px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,var(--gold-hi),transparent);opacity:.8
+}
+.card.arch{border-radius:clamp(140px,32vw,240px) clamp(140px,32vw,240px) 28px 28px / clamp(130px,26vw,195px) clamp(130px,26vw,195px) 28px 28px;padding-top:clamp(58px,10vw,86px)}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;padding:5px 14px;border-radius:999px;
+  background:rgba(232,182,76,.12);border:1px solid rgba(232,182,76,.35);
+  color:var(--gold-hi);font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px
+}
+.sub-copy{max-width:460px;margin:0 auto 14px;color:var(--fg-muted);font-size:.96rem}
+.orn-div{display:flex;align-items:center;justify-content:center;gap:12px;margin:14px auto;max-width:260px;color:var(--gold);opacity:.85}
+.orn-div::before,.orn-div::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+
+/* Hero Date & Quick Info Grid */
+.date-showcase{
+  display:inline-flex;align-items:center;justify-content:center;gap:16px;
+  margin:14px auto 18px;padding:12px 24px;border-radius:22px;
+  background:rgba(255,226,154,.06);border:1px solid rgba(232,182,76,.32)
+}
+.date-num{font:400 clamp(4.2rem,18vw,6.2rem)/.92 'Rozha One',serif;padding-right:4px}
+.date-side{text-align:left;border-left:1px solid rgba(232,182,76,.35);padding-left:16px}
+.date-side .d-month{font:400 1.35rem/1.2 'Rozha One','Noto Serif Kannada',serif;color:var(--gold-hi)}
+.date-side .d-day{font-size:.88rem;color:var(--fg-muted);font-weight:500}
+.date-side .d-time{margin-top:4px;display:inline-block;font-size:.82rem;font-weight:700;color:#28070f;background:var(--gold-hi);padding:2px 10px;border-radius:999px}
+
+.facts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 22px}
+.fact-pill{
+  padding:12px 10px;border-radius:16px;background:rgba(255,255,255,.04);
+  border:1px solid rgba(232,182,76,.22);display:flex;flex-direction:column;align-items:center;gap:3px
+}
+.fact-pill .f-ic{font-size:1.25rem;line-height:1}
+.fact-pill .f-lbl{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--gold);font-weight:700}
+.fact-pill .f-val{font-size:.84rem;color:var(--fg);font-weight:600;line-height:1.3}
+
+.bless-row{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:6px}
+.bless-count{font-size:.8rem;color:var(--fg-muted);letter-spacing:.02em}
+.bless-count b{color:var(--gold-hi)}
+
+/* Countdown Frosted Tiles */
+#cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 22px}
+.cd-tile{
+  padding:14px 6px 12px;border-radius:18px;
+  background:linear-gradient(180deg,rgba(232,182,76,.12),rgba(255,255,255,.03));
+  border:1px solid rgba(232,182,76,.32);box-shadow:inset 0 1px 0 rgba(255,235,180,.22)
+}
+.cd-tile b{
+  display:block;font:400 clamp(2rem,8vw,3.1rem)/1.05 'Rozha One',serif;
+  color:var(--gold-hi);font-variant-numeric:tabular-nums
+}
+.cd-tile span{display:block;margin-top:4px;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-muted);font-weight:600}
+
+/* Venue Card Details */
+.pin-wrap{
+  width:64px;height:64px;margin:0 auto 10px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,182,76,.28),rgba(232,182,76,.05));
+  border:1px solid rgba(232,182,76,.45);display:grid;place-items:center
+}
+.pin{font-size:1.95rem;animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.address-box{
+  max-width:440px;margin:12px auto 18px;padding:14px 16px;border-radius:16px;
+  background:rgba(0,0,0,.26);border:1px solid rgba(232,182,76,.22);font-size:.94rem;color:var(--fg)
+}
+.address-box small{display:block;margin-top:4px;color:var(--fg-muted);font-size:.8rem}
+
+/* RSVP & Contact Cards */
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0 14px}
+.contact-card{
+  padding:12px 14px;border-radius:18px;text-decoration:none;color:var(--fg);
+  background:rgba(255,255,255,.045);border:1px solid rgba(232,182,76,.28);
+  display:flex;align-items:center;gap:12px;text-align:left;transition:transform .2s,background .2s,border-color .2s
+}
+.contact-card:hover{transform:translateY(-2px);background:rgba(232,182,76,.12);border-color:var(--gold-hi)}
+.contact-ic{
+  width:38px;height:38px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:linear-gradient(135deg,#ffe296,#c98a1e);color:#26070f;font-size:1rem
+}
+.contact-card small{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--gold);font-weight:700}
+.contact-card strong{font-size:.95rem;letter-spacing:.02em;color:var(--fg)}
+.btn-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:6px}
+
+.rv{opacity:0;transform:translateY(48px) scale(.97);transition:.85s cubic-bezier(.2,.9,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* ================= SPOTIFY-STYLE MUSIC PLAYER (#player) ================= */
+#yt-host{
+  position:fixed;right:12px;bottom:calc(120px + env(safe-area-inset-bottom,0px));
+  width:200px;z-index:29;border-radius:14px;overflow:hidden;
+  border:1px solid rgba(232,182,76,.52);
+  box-shadow:0 12px 30px rgba(0,0,0,.72),0 0 0 1px rgba(255,230,168,.12);
+  background:#0a0408;transition:width .24s ease,bottom .24s ease,opacity .25s ease
+}
+#yt-host.yt-off{display:none}
+#yt-host.yt-compact{width:140px}
+#yt-host.yt-compact #yt-frame-box{height:79px}
+#yt-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:3px 7px;background:rgba(24,10,18,.94);
+  border-bottom:1px solid rgba(232,182,76,.24);
+  font-size:.66rem;color:var(--gold-hi);letter-spacing:.03em;font-weight:600
+}
+#yt-bar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#yt-size{
+  margin:0;padding:0;width:20px;height:20px;border:none;border-radius:50%;
+  background:rgba(255,255,255,.1);color:var(--gold-hi);box-shadow:none;
+  font-size:.75rem;line-height:1;display:grid;place-items:center;flex:none
+}
+#yt-size:hover{background:rgba(232,182,76,.28);transform:none;box-shadow:none}
+#yt-frame-box{position:relative;width:100%;height:113px;background:#000}
+#yt-frame-box iframe,#yt-player{position:absolute;inset:0;width:100%!important;height:100%!important;border:0;display:block}
+body.player-mini #yt-host{bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+#yt-fallback-link{
+  display:none;font-size:.68rem;color:var(--gold-hi);text-decoration:underline;
+  padding:3px 7px;background:rgba(24,10,18,.95);text-align:center
+}
+#yt-host.yt-hint #yt-fallback-link{display:block}
+#player{
+  position:fixed;left:50%;transform:translateX(-50%);
+  bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:30;
+  width:min(450px,calc(100% - 20px));padding:10px 14px 9px;border-radius:18px;
+  background:linear-gradient(145deg,rgba(24,14,22,.94),rgba(13,9,14,.96));
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,.12);
+  box-shadow:0 16px 42px rgba(0,0,0,.72),0 0 0 1px rgba(232,182,76,.14),inset 0 1px 0 rgba(255,255,255,.08);
+  text-align:left;transition:width .28s ease,padding .28s ease,border-radius .28s ease
+}
+.sp-top{display:flex;align-items:center;gap:11px}
+.sp-art-wrap{
+  position:relative;width:46px;height:46px;flex:none;border-radius:8px;overflow:hidden;
+  background:#281422;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:pointer;border:1px solid rgba(255,255,255,.12)
+}
+#sp-art{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+#player.on #sp-art{transform:scale(1.06)}
+.sp-eq-badge{
+  position:absolute;inset:0;background:rgba(0,0,0,.42);display:flex;align-items:flex-end;justify-content:center;
+  gap:2.5px;padding-bottom:8px;opacity:0;transition:opacity .25s
+}
+#player.on .sp-eq-badge{opacity:1}
+.sp-eq-badge i{width:3px;height:14px;border-radius:2px;background:var(--sp-green);transform-origin:bottom;animation:eq .68s ease-in-out infinite alternate paused}
+#player.on .sp-eq-badge i{animation-play-state:running}
+@keyframes eq{from{transform:scaleY(.18)}to{transform:scaleY(1)}}
+
+.sp-meta{flex:1;min-width:0}
+.sp-title-row{display:flex;align-items:center;gap:6px}
+#sp-title{font-size:.86rem;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#sp-artist{font-size:.73rem;color:#b3a8b8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+.sp-live-dot{width:6px;height:6px;border-radius:50%;background:var(--sp-green);flex:none;display:none;box-shadow:0 0 8px var(--sp-green)}
+#player.on .sp-live-dot{display:inline-block}
+
+.sp-controls{display:flex;align-items:center;gap:2px;flex:none}
+.sp-ic-btn{
+  width:32px;height:32px;margin:0;padding:0;border:none;border-radius:50%;
+  background:transparent;color:#c9bfc9;box-shadow:none;display:grid;place-items:center;
+  transition:color .2s,transform .2s,background .2s
+}
+.sp-ic-btn:hover{color:#fff;background:rgba(255,255,255,.08);transform:scale(1.06);box-shadow:none}
+.sp-ic-btn svg{width:16px;height:16px;fill:currentColor}
+.sp-ic-btn.liked{color:var(--sp-green)}
+.sp-ic-btn.liked svg{animation:heartPop .35s cubic-bezier(.2,1.6,.4,1)}
+@keyframes heartPop{50%{transform:scale(1.35)}}
+
+#play{
+  width:38px;height:38px;margin:0 3px;padding:0;border:none;border-radius:50%;
+  background:#fff;color:#0e0810;box-shadow:0 4px 14px rgba(0,0,0,.4);
+  display:grid;place-items:center;flex:none
+}
+#play:hover{background:#f3f3f3;transform:scale(1.07);box-shadow:0 6px 18px rgba(255,255,255,.22)}
+#play svg{width:17px;height:17px;fill:currentColor}
+
+/* Spotify Seekbar & Volume Footer Row */
+.sp-bottom{display:flex;align-items:center;gap:8px;margin-top:7px}
+.sp-time{font-size:.67rem;color:#a79cac;font-variant-numeric:tabular-nums;min-width:29px}
+.sp-time.end{text-align:right}
+.sp-seek-wrap{flex:1;position:relative;height:16px;display:flex;align-items:center;cursor:pointer}
+.sp-track{width:100%;height:4px;border-radius:999px;background:rgba(255,255,255,.16);position:relative;overflow:visible}
+#sp-fill{position:absolute;left:0;top:0;bottom:0;width:0%;border-radius:999px;background:#fff;transition:background .2s}
+.sp-seek-wrap:hover #sp-fill{background:var(--sp-green)}
+#sp-thumb{
+  position:absolute;top:50%;left:0%;width:11px;height:11px;border-radius:50%;
+  background:#fff;transform:translate(-50%,-50%) scale(0);box-shadow:0 2px 6px rgba(0,0,0,.6);
+  transition:transform .16s ease
+}
+.sp-seek-wrap:hover #sp-thumb,.sp-seek-wrap.dragging #sp-thumb{transform:translate(-50%,-50%) scale(1)}
+
+.sp-vol-wrap{display:flex;align-items:center;gap:4px;margin-left:4px}
+#vol{width:56px;height:4px;accent-color:var(--sp-green);cursor:pointer;margin:0}
+
+/* Compact Collapsed Pill State */
+#player.mini{width:auto;padding:7px 10px 7px 8px;border-radius:999px}
+#player.mini .sp-bottom,#player.mini .sp-hide-mini{display:none}
+#player.mini .sp-meta{max-width:128px}
+#player.mini .sp-art-wrap{width:38px;height:38px;border-radius:50%}
+
+/* Language Toggle & Toast */
+#lang{
+  position:fixed;right:12px;top:calc(10px + env(safe-area-inset-top,0px));z-index:35;
+  padding:.34em 1em;font-size:.86rem;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)
+}
+#toast{
+  position:fixed;left:50%;bottom:calc(118px + env(safe-area-inset-bottom,0px));
+  transform:translate(-50%,14px);z-index:50;padding:9px 18px;border-radius:999px;
+  background:rgba(20,10,18,.94);color:var(--gold-hi);border:1px solid rgba(232,182,76,.5);
+  font-size:.84rem;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.6);
+  opacity:0;pointer-events:none;transition:opacity .28s ease,transform .28s ease
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+.p{position:fixed;top:-30px;z-index:25;pointer-events:none;width:13px;height:16px;border-radius:80% 0;will-change:transform;animation:fall linear forwards}
+@keyframes fall{to{transform:translate3d(var(--dx),108vh,0) rotate(720deg)}}
+
+@media(max-width:520px){
+  #yt-host{right:10px;width:168px;bottom:calc(122px + env(safe-area-inset-bottom,0px))}
+  #yt-frame-box{height:95px}
+  #yt-host.yt-compact{width:128px}
+  #yt-host.yt-compact #yt-frame-box{height:72px}
+  .facts-grid{grid-template-columns:1fr;gap:8px}
+  .fact-pill{flex-direction:row;justify-content:flex-start;text-align:left;padding:10px 14px;gap:12px}
+  .contact-grid{grid-template-columns:1fr}
+  .sp-vol-wrap{display:none}
+  .date-showcase{flex-direction:column;gap:6px;padding:14px 20px}
+  .date-side{border-left:none;border-top:1px solid rgba(232,182,76,.3);padding:10px 0 0;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<!-- ================= ROYAL TEMPLE DOOR GATE ================= -->
+<div id="gate">
+  <div id="gate-lintel" aria-hidden="true">
+    <svg viewBox="0 0 1200 84" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#ffe7a3"/><stop offset="100%" stop-color="#b57416"/>
+        </linearGradient>
+      </defs>
+      <path d="M0,10 Q100,66 200,10 Q300,66 400,10 Q500,66 600,10 Q700,66 800,10 Q900,66 1000,10 Q1100,66 1200,10" fill="none" stroke="#ff9500" stroke-width="11" stroke-linecap="round" stroke-dasharray="1 18"/>
+      <path d="M0,12 Q100,68 200,12 Q300,68 400,12 Q500,68 600,12 Q700,68 800,12 Q900,68 1000,12 Q1100,68 1200,12" fill="none" stroke="#ffd23d" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 24"/>
+      <g fill="#2d7a31" stroke="#184a1c" stroke-width="1">
+        <path d="M100,42 C92,58 96,74 100,80 C104,74 108,58 100,42Z"/>
+        <path d="M300,42 C292,58 296,74 300,80 C304,74 308,58 300,42Z"/>
+        <path d="M500,42 C492,58 496,74 500,80 C504,74 508,58 500,42Z"/>
+        <path d="M700,42 C692,58 696,74 700,80 C704,74 708,58 700,42Z"/>
+        <path d="M900,42 C892,58 896,74 900,80 C904,74 908,58 900,42Z"/>
+        <path d="M1100,42 C1092,58 1096,74 1100,80 C1104,74 1108,58 1100,42Z"/>
+      </g>
+      <rect x="0" y="0" width="1200" height="8" fill="url(#gGold)" opacity=".9"/>
+    </svg>
+  </div>
+  <div id="gate-beam" aria-hidden="true"></div>
+  <div id="gate-burst" aria-hidden="true"></div>
+
+  <div class="door l" aria-hidden="true">
+    <div class="door-frame">
+      <div class="stud-row"><i class="stud"></i><i class="stud"></i><i class="stud"></i><i class="stud"></i></div>
+      <div class="door-arch">
+        <svg class="lotus-carve" viewBox="0 0 120 120">
+          <g fill="none" stroke="#e8b64c" stroke-width="1.8" opacity=".9">
+            <circle cx="60" cy="60" r="46" stroke-dasharray="3 4"/>
+            <circle cx="60" cy="60" r="34"/>
+            <path d="M60 18 C72 34 72 48 60 60 C48 48 48 34 60 18Z" fill="rgba(232,182,76,.16)"/>
+            <path d="M60 102 C72 86 72 72 60 60 C48 72 48 86 60 102Z" fill="rgba(232,182,76,.16)"/>
+            <path d="M18 60 C34 48 48 48 60 60 C48 72 34 72 18 60Z" fill="rgba(232,182,76,.16)"/>
+            <path d="M102 60 C86 48 72 48 60 60 C72 72 86 72 102 60Z" fill="rgba(232,182,76,.16)"/>
+            <path d="M30 30 C46 36 54 44 60 60 C44 54 36 46 30 30Z"/>
+            <path d="M90 30 C74 36 66 44 60 60 C76 54 84 46 90 30Z"/>
+            <path d="M30 90 C46 84 54 76 60 60 C44 66 36 74 30 90Z"/>
+            <path d="M90 90 C74 84 66 76 60 60 C76 66 84 74 90 90Z"/>
+            <circle cx="60" cy="60" r="9" fill="#e8b64c"/>
+          </g>
+        </svg>
+      </div>
+      <div class="stud-row"><i class="stud"></i><i class="stud"></i><i class="stud"></i><i class="stud"></i></div>
+    </div>
+    <div class="knocker"><div class="knocker-plate"></div><div class="knocker-ring"></div></div>
+  </div>
+
+  <div class="door r" aria-hidden="true">
+    <div class="door-frame">
+      <div class="stud-row"><i class="stud"></i><i class="stud"></i><i class="stud"></i><i class="stud"></i></div>
+      <div class="door-arch">
+        <svg class="lotus-carve" viewBox="0 0 120 120">
+          <g fill="none" stroke="#e8b64c" stroke-width="1.8" opacity=".9">
+            <circle cx="60" cy="60" r="46" stroke-dasharray="3 4"/>
+            <circle cx="60" cy="60" r="34"/>
+            <path d="M60 18 C72 34 72 48 60 60 C48 48 48 34 60 18Z" fill="rgba(232,182,76,.16)"/>
+            <path d="M60 102 C72 86 72 72 60 60 C48 72 48 86 60 102Z" fill="rgba(232,182,76,.16)"/>
+            <path d="M18 60 C34 48 48 48 60 60 C48 72 34 72 18 60Z" fill="rgba(232,182,76,.16)"/>
+            <path d="M102 60 C86 48 72 48 60 60 C72 72 86 72 102 60Z" fill="rgba(232,182,76,.16)"/>
+            <path d="M30 30 C46 36 54 44 60 60 C44 54 36 46 30 30Z"/>
+            <path d="M90 30 C74 36 66 44 60 60 C76 54 84 46 90 30Z"/>
+            <path d="M30 90 C46 84 54 76 60 60 C44 66 36 74 30 90Z"/>
+            <path d="M90 90 C74 84 66 76 60 60 C76 66 84 74 90 90Z"/>
+            <circle cx="60" cy="60" r="9" fill="#e8b64c"/>
+          </g>
+        </svg>
+      </div>
+      <div class="stud-row"><i class="stud"></i><i class="stud"></i><i class="stud"></i><i class="stud"></i></div>
+    </div>
+    <div class="knocker"><div class="knocker-plate"></div><div class="knocker-ring"></div></div>
+  </div>
+
+  <button id="seal" aria-label="Open invitation">
+    <span class="seal-om" data-kn="॥ ಶ್ರೀ ॥">॥ SHRI ॥</span>
+    <span class="seal-mk">M ♥ K</span>
+    <span class="seal-cta" data-kn="ತೆರೆಯಲು ಒತ್ತಿ">Tap to Open</span>
+  </button>
+</div>
+
+<button id="lang" aria-label="Switch language">ಕನ್ನಡ</button>
+
+<canvas id="gl" aria-hidden="true"></canvas><div class="veil"></div>
+
+<div class="film" id="film"><div class="stage">
+  <div class="d" data-kn="॥ ಶ್ರೀ ವೀರಭದ್ರೇಶ್ವರ ಪ್ರಸನ್ನ ॥">॥ Shri Veerabhadreshwara Prasanna ॥</div>
+  <div id="title"><div class="nm" data-kn="ಮಾರುತಿ">Maruti</div><div class="amp d">&amp;</div><div class="nm" data-kn="ಕಾವೇರಿ">Kaveri</div></div>
+  <div id="info">
+    <div class="info-badge" data-kn="ನಿಶ್ಚಿತಾರ್ಥ ಆಮಂತ್ರಣ">Engagement Invitation</div>
+    <div class="d" data-kn="ಮಾರುತಿ ♥ ಕಾವೇರಿ">Maruti ♥ Kaveri</div>
+    <div class="info-meta">
+      <b data-kn="ಶುಕ್ರವಾರ, 29 ಜನವರಿ 2027 · ಬೆಳಿಗ್ಗೆ 11:00">Friday, 29 January 2027 · 11:00 AM</b>
+      <span data-kn="ವೀರಭದ್ರ ದೇವಸ್ಥಾನ, ಬೆಸ್ತರ ಪೇಟೆ, ಕಿತ್ತೂರು">Veerabhadra Temple, Bestara Pete, Kittur</span>
+    </div>
+    <div class="info-hint" data-kn="ವಿವರಗಳಿಗಾಗಿ ಕೆಳಗೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ ↓">Scroll down for full details &amp; RSVP ↓</div>
+  </div>
+  <p id="cap" class="d" aria-live="polite"></p>
+  <div class="bar"><i id="prog"></i></div>
+  <button id="auto" data-kn="▶ ವಿಡಿಯೋ ನೋಡಿ">▶ Play the story</button>
+</div></div>
+
+<!-- ================= UPGRADED INFORMATION SECTIONS ================= -->
+<main class="info-wrap">
+
+  <!-- 1. Hero Invitation Card -->
+  <section class="s">
+    <div class="card arch rv">
+      <div class="eyebrow" data-kn="॥ ಶ್ರೀ ವೀರಭದ್ರೇಶ್ವರ ಪ್ರಸನ್ನ ॥">॥ Shri Veerabhadreshwara Prasanna ॥</div>
+      <p class="sub-copy" data-kn="ಗುರುಹಿರಿಯರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ, ನಮ್ಮ ನಿಶ್ಚಿತಾರ್ಥ ಸಮಾರಂಭಕ್ಕೆ ನಿಮ್ಮನ್ನು ಆತ್ಮೀಯವಾಗಿ ಆಹ್ವಾನಿಸುತ್ತೇವೆ">With the blessings of our elders, we warmly invite you and your family to celebrate our engagement ceremony</p>
+
+      <h1 data-kn="ಮಾರುತಿ">Maruti</h1>
+      <div class="orn-div"><span class="d" data-kn="ಮತ್ತು">and</span></div>
+      <h1 data-kn="ಕಾವೇರಿ">Kaveri</h1>
+
+      <div class="date-showcase">
+        <div class="date-num">29</div>
+        <div class="date-side">
+          <div class="d-month" data-kn="ಜನವರಿ 2027">January 2027</div>
+          <div class="d-day" data-kn="ಶುಕ್ರವಾರ · ಶುಭ ಮುಹೂರ್ತ">Friday · Auspicious Muhurta</div>
+          <div class="d-time" data-kn="ಬೆಳಿಗ್ಗೆ 11:00 ಗಂಟೆಗೆ">11:00 AM IST</div>
+        </div>
+      </div>
+
+      <div class="facts-grid">
+        <div class="fact-pill">
+          <span class="f-ic">🪔</span>
+          <div><div class="f-lbl" data-kn="ಸಮಾರಂಭ">Ceremony</div><div class="f-val" data-kn="ನಿಶ್ಚಿತಾರ್ಥ">Engagement</div></div>
+        </div>
+        <div class="fact-pill">
+          <span class="f-ic">⏰</span>
+          <div><div class="f-lbl" data-kn="ಮುಹೂರ್ತ">Muhurta</div><div class="f-val" data-kn="ಬೆಳಿಗ್ಗೆ 11:00">11:00 AM</div></div>
+        </div>
+        <div class="fact-pill">
+          <span class="f-ic">🛕</span>
+          <div><div class="f-lbl" data-kn="ಸ್ಥಳ">Venue</div><div class="f-val" data-kn="ಕಿತ್ತೂರು">Kittur</div></div>
+        </div>
+      </div>
+
+      <div class="bless-row">
+        <button id="bless" data-kn="🌼 ಆಶೀರ್ವದಿಸಿ">🌼 Shower Your Blessings</button>
+        <div class="bless-count"><b id="bless-num">108</b> <span data-kn="ಆಶೀರ್ವಾದಗಳು ಸ್ವೀಕರಿಸಲಾಗಿದೆ">blessings received</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Countdown & Save the Date -->
+  <section class="s">
+    <div class="card rv">
+      <div class="eyebrow" data-kn="ದಿನಾಂಕವನ್ನು ಗುರುತಿಸಿಕೊಳ್ಳಿ">Save The Date</div>
+      <h2 data-kn="ಶುಭ ಘಳಿಗೆಗೆ ಉಳಿದ ಸಮಯ">Counting Down to the Muhurta</h2>
+      <div id="cd"></div>
+      <div class="btn-row">
+        <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Maruti%20%26%20Kaveri%20Engagement&dates=20270129T053000Z/20270129T083000Z&location=Veerabhadra%20Temple%2C%20Bestara%20Pete%2C%20Kittur%2C%20Karnataka&details=You%20are%20warmly%20invited%20to%20the%20engagement%20ceremony%20of%20Maruti%20%26%20Kaveri." data-kn="📅 ಗೂಗಲ್ ಕ್ಯಾಲೆಂಡರ್">📅 Google Calendar</a>
+        <button type="button" class="btn-ghost" id="ics-btn" data-kn="⬇ ಕ್ಯಾಲೆಂಡರ್ (.ics)">⬇ Download .ics</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Venue & Directions -->
+  <section class="s">
+    <div class="card rv">
+      <div class="eyebrow" data-kn="ಸಮಾರಂಭದ ಸ್ಥಳ">Ceremony Venue</div>
+      <div class="pin-wrap"><div class="pin">📍</div></div>
+      <h2 data-kn="ವೀರಭದ್ರ ದೇವಸ್ಥಾನ">Veerabhadra Temple</h2>
+      <div class="address-box">
+        <div data-kn="ಬೆಸ್ತರ ಪೇಟೆ, ಕಿತ್ತೂರು, ಕರ್ನಾಟಕ">Bestara Pete, Kittur, Karnataka</div>
+        <small data-kn="ಶುಕ್ರವಾರ, 29 ಜನವರಿ 2027 · ಬೆಳಿಗ್ಗೆ 11:00">Friday, 29 January 2027 · 11:00 AM</small>
+      </div>
+      <div class="btn-row">
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Veerabhadra+Temple+Bestara+Pete+Kittur+Karnataka" data-kn="🗺️ ದಾರಿ ನೋಡಿ">🗺️ Open in Google Maps</a>
+        <button type="button" class="btn-ghost" id="copy-addr" data-kn="📋 ವಿಳಾಸ ಕಾಪಿ ಮಾಡಿ">📋 Copy Address</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. RSVP & Family Contact -->
+  <section class="s">
+    <div class="card rv">
+      <div class="eyebrow" data-kn="ಸಂಪರ್ಕ ಮತ್ತು ಹಂಚಿಕೊಳ್ಳಿ">RSVP &amp; Contact</div>
+      <h2 data-kn="ನೀವು ಬರುವಿರಾ?">Will You Join Us?</h2>
+      <p class="sub-copy" data-kn="ನಿಮ್ಮ ಉಪಸ್ಥಿತಿ ಮತ್ತು ಆಶೀರ್ವಾದ ನಮ್ಮ ಸಂಭ್ರಮವನ್ನು ಇನ್ನಷ್ಟು ಹೆಚ್ಚಿಸುತ್ತದೆ">Your presence and warm blessings will make our special day truly unforgettable.</p>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="tel:+919632300602">
+          <div class="contact-ic">📞</div>
+          <div><small data-kn="ಕರೆ ಮಾಡಿ 1">Call Host 1</small><strong>+91 96323 00602</strong></div>
+        </a>
+        <a class="contact-card" href="tel:+919743072602">
+          <div class="contact-ic">📞</div>
+          <div><small data-kn="ಕರೆ ಮಾಡಿ 2">Call Host 2</small><strong>+91 97430 72602</strong></div>
+        </a>
+      </div>
+
+      <div class="btn-row">
+        <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/919632300602?text=We%20will%20be%20there%20for%20Maruti%20%26%20Kaveri%E2%80%99s%20engagement!" data-kn="✅ ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ತಿಳಿಸಿ">✅ RSVP on WhatsApp</a>
+        <a class="btn btn-ghost" id="share" target="_blank" rel="noopener" data-kn="💬 ಆಮಂತ್ರಣ ಹಂಚಿ">💬 Share Invitation</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- ================= SPOTIFY-STYLE MUSIC PLAYER ================= -->
+<audio id="bg-audio" preload="none" loop playsinline></audio>
+<div id="yt-host" class="yt-off" role="region" aria-label="YouTube music player">
+  <div id="yt-bar">
+    <span id="yt-bar-lbl">Madarangi · YouTube</span>
+    <button type="button" id="yt-size" aria-label="Shrink or expand video" title="Shrink / Expand">−</button>
+  </div>
+  <div id="yt-frame-box"><div id="yt-player"></div></div>
+  <a id="yt-fallback-link" href="https://youtu.be/w7eReCd3HtE" target="_blank" rel="noopener">Tap video above · Open on YouTube</a>
+</div>
+<div id="player" role="region" aria-label="Music player">
+  <div class="sp-top">
+    <div class="sp-art-wrap" id="sp-toggle-mini" title="Expand / Collapse player">
+      <img id="sp-art" src="https://i.ytimg.com/vi/w7eReCd3HtE/hqdefault.jpg" alt="Album art">
+      <div class="sp-eq-badge" aria-hidden="true">
+        <i></i><i style="animation-delay:-.4s"></i><i style="animation-delay:-.2s"></i><i style="animation-delay:-.55s"></i>
+      </div>
+    </div>
+
+    <div class="sp-meta">
+      <div class="sp-title-row">
+        <span class="sp-live-dot"></span>
+        <div id="sp-title">Madarangi (Instrumental)</div>
+      </div>
+      <div id="sp-artist">Milana · Mano Murthy</div>
+    </div>
+
+    <div class="sp-controls">
+      <button class="sp-ic-btn sp-hide-mini" id="sp-like" aria-label="Like song" title="Like">
+        <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      </button>
+      <button class="sp-ic-btn sp-hide-mini" id="sp-prev" aria-label="Previous or restart track" title="Previous / Restart">
+        <svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+      </button>
+      <button id="play" aria-label="Play music" title="Play / Pause">
+        <svg id="play-ic" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <button class="sp-ic-btn sp-hide-mini" id="sp-next" aria-label="Next track" title="Switch Track">
+        <svg viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+      </button>
+      <button class="sp-ic-btn" id="sp-min" aria-label="Minimize player" title="Minimize / Expand">
+        <svg id="min-ic" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="sp-bottom">
+    <span class="sp-time" id="sp-cur">0:00</span>
+    <div class="sp-seek-wrap" id="sp-seek" role="slider" aria-label="Seek audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+      <div class="sp-track">
+        <div id="sp-fill"></div>
+        <div id="sp-thumb"></div>
+      </div>
+    </div>
+    <span class="sp-time end" id="sp-dur">4:50</span>
+    <div class="sp-vol-wrap">
+      <button class="sp-ic-btn" id="sp-mute" aria-label="Mute or unmute" title="Mute / Unmute" style="width:24px;height:24px">
+        <svg id="vol-ic" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+      </button>
+      <input id="vol" type="range" min="0" max="1" step=".02" value=".72" aria-label="Volume">
+    </div>
+  </div>
+</div>
+
+<script src="./song-config.js"></script>
+<script>
+const $=i=>document.getElementById(i),root=document.documentElement;
+const SITE_LINK=location.protocol.startsWith('http')?location.href:'';
+const INVITE_TEXT='🌼 You are invited to the engagement of Maruti & Kaveri\n📅 Friday, 29 January 2027, 11:00 AM\n📍 Veerabhadra Temple, Bestara Pete, Kittur\n📞 9632300602 / 9743072602'+(SITE_LINK?'\n\n'+SITE_LINK:'');
+$('share').href='https://wa.me/?text='+encodeURIComponent(INVITE_TEXT);
+
+/* Toast Helper */
+let toastTimer=0;
+function showToast(msg){
+  const el=$('toast');el.textContent=msg;el.classList.add('show');
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2400);
+}
+
+/* Falling Petals */
+function petals(n){const cap=Math.min(n,28);for(let i=0;i<cap;i++){const p=document.createElement('i');p.className='p';p.style.cssText=`left:${Math.random()*100}%;background:${['#ff8f00','#ffc400','#d81b4a','#fff5e0'][i%4]};--dx:${Math.random()*180-90}px;animation-duration:${3+Math.random()*3.5}s;animation-delay:${Math.random()*.8}s`;p.onanimationend=()=>p.remove();document.body.append(p)}}
+setInterval(()=>{if(!document.hidden&&document.querySelectorAll('.p').length<16)petals(1)},1400);
+
+/* ================= SPOTIFY-STYLE MUSIC ENGINE (song-config.js + MP3 + YOUTUBE + SYNTH) ================= */
+const FALLBACK_ART='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><radialGradient id="g" cx="50%" cy="50%" r="55%"><stop offset="0%" stop-color="#ffd56b"/><stop offset="55%" stop-color="#a85e12"/><stop offset="100%" stop-color="#2b0812"/></radialGradient></defs><rect width="120" height="120" fill="url(#g)"/><circle cx="60" cy="60" r="38" fill="none" stroke="#fff2c2" stroke-width="2" stroke-dasharray="4 4"/><circle cx="60" cy="60" r="14" fill="#26070f" stroke="#ffe59e" stroke-width="3"/><text x="60" y="65" text-anchor="middle" fill="#ffe59e" font-size="14" font-family="serif">♫</text></svg>');
+
+const CFG=Object.assign({
+  mp3File:'song.mp3',
+  title:'Madarangi (Instrumental)',
+  titleKn:'ಮದರಂಗಿ (ಮಿಲನ)',
+  artist:'Milana · Mano Murthy',
+  artistKn:'ಮಿಲನ · ಮನೋ ಮೂರ್ತಿ',
+  coverArt:'',
+  youtubeId:'w7eReCd3HtE',
+  useYouTubeFallback:true,
+  suppressMp3Check:false
+},window.SONG_CONFIG||{});
+
+const YT_ID=(CFG.youtubeId||'').trim();
+const YT_ART=YT_ID?`https://i.ytimg.com/vi/${encodeURIComponent(YT_ID)}/hqdefault.jpg`:FALLBACK_ART;
+const MAIN_ART=(CFG.coverArt||'').trim()||YT_ART;
+let rawMp3=(CFG.mp3File||'').trim();
+if(rawMp3.startsWith('./'))rawMp3=rawMp3.slice(2);
+else if(rawMp3.startsWith('/'))rawMp3=rawMp3.slice(1);
+const MP3_REL=rawMp3;
+const MP3_URL=MP3_REL?'./'+MP3_REL.split('/').map(encodeURIComponent).join('/'):'';
+
+/* Sync YouTube fallback link & mini-player label from config */
+if(YT_ID){
+  $('yt-fallback-link').href=`https://youtu.be/${encodeURIComponent(YT_ID)}`;
+  $('yt-bar-lbl').textContent=`${(CFG.title||'Music').split('(')[0].trim()} · YouTube`;
+}
+
+const TRACKS=[];
+if(CFG.useYouTubeFallback&&YT_ID){
+  TRACKS.push({
+    type:'yt',videoId:YT_ID,duration:290,
+    title:CFG.title,titleKn:CFG.titleKn||CFG.title,
+    artist:CFG.artist,artistKn:CFG.artistKn||CFG.artist,
+    art:MAIN_ART
+  });
+}
+TRACKS.push({
+  type:'synth',duration:120,
+  title:'Mangala Melody',titleKn:'ಮಂಗಳ ನಾದ',
+  artist:'Temple Ambient Chime',artistKn:'ಶುಭ ಮಂಗಳ ವಾದ್ಯ',
+  art:FALLBACK_ART
+});
+
+const ICON_PLAY='<path d="M8 5v14l11-7z"/>';
+const ICON_PAUSE='<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';
+const ICON_VOL='<path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>';
+const ICON_MUTE='<path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>';
+
+const bgAudio=$('bg-audio');
+const ytHost=$('yt-host');
+let trackIdx=0,isMusicOn=false,isMuted=false,lastVol=.72,isSeeking=false;
+let ytPlayer=null,ytReady=false,ytFailed=false,ytErrorCode='',ytLoadedOnce=false,wantYT=false,ytFallbackTimer=0,ytAutoplayHintTimer=0;
+let mp3Available=false,mp3ProbeDone=false,waitingForProbe=false,probeGuardTimer=0;
+let ac,out,synthTimer=0,step=0,synthSec=0;
+const tune=[0,2,4,7,9,7,4,2,4,7,9,12,9,7,4,2,0,-3,0,2,4,2,0,0];
+
+$('sp-art').onerror=()=>{if($('sp-art').src!==FALLBACK_ART)$('sp-art').src=FALLBACK_ART};
+
+function fmtTime(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+function mp3ProbeWaitingVisual(){return !mp3ProbeDone&&!isMusicOn}
+function syncYtBoxVisibility(){
+  const tr=TRACKS[trackIdx];
+  const show=tr&&tr.type==='yt'&&!ytFailed&&!mp3ProbeWaitingVisual();
+  ytHost.classList.toggle('yt-off',!show);
+}
+function updateTrackUI(){
+  const tr=TRACKS[trackIdx];
+  if(!tr)return;
+  $('sp-title').textContent=kn?(tr.titleKn||tr.title):tr.title;
+  $('sp-artist').textContent=kn?(tr.artistKn||tr.artist):tr.artist;
+  $('sp-art').src=tr.art||FALLBACK_ART;
+  $('sp-dur').textContent=fmtTime(tr.duration);
+  syncYtBoxVisibility();
+}
+function setPlayStateUI(on){
+  isMusicOn=on;
+  $('player').classList.toggle('on',on);
+  $('play-ic').innerHTML=on?ICON_PAUSE:ICON_PLAY;
+  $('play').ariaLabel=on?'Pause music':'Play music';
+}
+function findTrackIndex(type){return TRACKS.findIndex(t=>t.type===type)}
+function fallbackToSynth(msg){
+  const si=findTrackIndex('synth');
+  if(si===-1)return;
+  clearTimeout(ytFallbackTimer);clearTimeout(ytAutoplayHintTimer);wantYT=false;
+  trackIdx=si;updateTrackUI();startSynth();
+  if(msg)showToast(msg);
+}
+
+/* Activate detected local MP3 file cleanly (works on Vercel HTTP/HTTPS AND local file://) */
+function registerLocalMp3(knownDuration){
+  if(mp3Available)return;
+  mp3Available=true;
+  mp3ProbeDone=true;
+  clearTimeout(probeGuardTimer);
+  const mp3Track={
+    type:'mp3',duration:(isFinite(knownDuration)&&knownDuration>0)?knownDuration:290,
+    title:CFG.title,titleKn:CFG.titleKn||CFG.title,
+    artist:CFG.artist,artistKn:CFG.artistKn||CFG.artist,
+    art:MAIN_ART
+  };
+  if(findTrackIndex('mp3')===-1)TRACKS.unshift(mp3Track);
+  bgAudio.volume=isMuted?0:parseFloat($('vol').value);
+  trackIdx=0;
+  updateTrackUI();
+  if(waitingForProbe){
+    waitingForProbe=false;
+    music(true);
+  }
+}
+
+function finishProbeMissing(){
+  if(mp3ProbeDone)return;
+  mp3ProbeDone=true;
+  clearTimeout(probeGuardTimer);
+  if(CFG.useYouTubeFallback&&YT_ID)ensureYouTubeApi();
+  syncYtBoxVisibility();
+  if(waitingForProbe){
+    waitingForProbe=false;
+    music(true);
+  }
+}
+
+/* Probe local MP3 (default: ./song.mp3) right beside index.html */
+if(!MP3_URL||CFG.suppressMp3Check){
+  finishProbeMissing();
+}else if(location.protocol.startsWith('http')&&window.fetch){
+  fetch(MP3_URL,{method:'HEAD'}).then(res=>{
+    const ct=(res.headers.get('content-type')||'').toLowerCase();
+    if(res.ok&&!ct.includes('text/html')){
+      bgAudio.src=MP3_URL;
+      bgAudio.preload='auto';
+      bgAudio.load();
+      registerLocalMp3(bgAudio.duration);
+    }else{
+      finishProbeMissing();
+    }
+  }).catch(()=>finishProbeMissing());
+}else{
+  /* file:// fallback probe using <audio> directly */
+  const onFileProbeOk=()=>{
+    bgAudio.removeEventListener('loadedmetadata',onFileProbeOk);
+    bgAudio.removeEventListener('error',onFileProbeErr);
+    registerLocalMp3(bgAudio.duration);
+  };
+  const onFileProbeErr=()=>{
+    bgAudio.removeEventListener('loadedmetadata',onFileProbeOk);
+    bgAudio.removeEventListener('error',onFileProbeErr);
+    bgAudio.removeAttribute('src');
+    finishProbeMissing();
+  };
+  bgAudio.addEventListener('loadedmetadata',onFileProbeOk);
+  bgAudio.addEventListener('error',onFileProbeErr);
+  bgAudio.preload='metadata';
+  bgAudio.src=MP3_URL;
+}
+
+bgAudio.addEventListener('loadedmetadata',()=>{
+  const mi=findTrackIndex('mp3');
+  if(mi!==-1&&isFinite(bgAudio.duration)&&bgAudio.duration>0){
+    TRACKS[mi].duration=bgAudio.duration;
+    if(trackIdx===mi)$('sp-dur').textContent=fmtTime(bgAudio.duration);
+  }
+});
+bgAudio.addEventListener('play',()=>{if(TRACKS[trackIdx]&&TRACKS[trackIdx].type==='mp3')setPlayStateUI(true)});
+bgAudio.addEventListener('pause',()=>{if(TRACKS[trackIdx]&&TRACKS[trackIdx].type==='mp3'&&!bgAudio.ended)setPlayStateUI(false)});
+bgAudio.addEventListener('error',()=>{
+  if(!mp3Available)return;
+  mp3Available=false;
+  const mi=findTrackIndex('mp3');
+  if(mi!==-1)TRACKS.splice(mi,1);
+  if(CFG.useYouTubeFallback&&YT_ID&&!ytFailed){
+    ensureYouTubeApi();
+    trackIdx=findTrackIndex('yt');if(trackIdx===-1)trackIdx=0;
+    updateTrackUI();
+    if(isMusicOn)music(true);
+    showToast(`${MP3_REL} could not play — trying YouTube`);
+  }else{
+    fallbackToSynth(`${MP3_REL} could not play — playing Mangala Melody`);
+  }
+});
+
+/* Built-in Web Audio Synth (Mangala Melody & Offline Fallback) */
+function note(f,t,d,v,type){const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.04);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(out);o.start(t);o.stop(t+d)}
+function beat(){const si=findTrackIndex('synth'),dur=si!==-1?TRACKS[si].duration:120;const t=ac.currentTime+.05;note(293.66*2**(tune[step%24]/12),t,1.1,.22,'triangle');if(step%4==0){note(146.83,t,2.4,.12,'sine');note(220,t,2.4,.07,'sine')}step++;synthSec=(synthSec+.48)%dur}
+function startSynth(){
+  if(!ac){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;ac=new C;out=ac.createGain();out.connect(ac.destination)}
+  out.gain.value=isMuted?0:parseFloat($('vol').value);
+  clearInterval(synthTimer);ac.resume();beat();synthTimer=setInterval(beat,480);
+  setPlayStateUI(true);
+}
+function stopSynth(){clearInterval(synthTimer);synthTimer=0;if(ac&&ac.state==='running')ac.suspend()}
+
+/* Lazy-load YouTube IFrame Player API only if no local MP3 is active */
+function ensureYouTubeApi(){
+  if(ytLoadedOnce||!YT_ID||!CFG.useYouTubeFallback)return;
+  ytLoadedOnce=true;
+  const tag=document.createElement('script');
+  tag.src='https://www.youtube.com/iframe_api';
+  tag.onerror=()=>{ytFailed=true;ytErrorCode='API blocked';syncYtBoxVisibility()};
+  document.head.appendChild(tag);
+}
+
+window.onYouTubeIframeAPIReady=function(){
+  if(!YT_ID)return;
+  try{
+    const vars={
+      autoplay:0,controls:1,disablekb:1,enablejsapi:1,fs:0,
+      iv_load_policy:3,modestbranding:1,playsinline:1,rel:0,
+      loop:1,playlist:YT_ID
+    };
+    if(location.protocol.startsWith('http'))vars.origin=location.origin;
+    ytPlayer=new YT.Player('yt-player',{
+      height:'113',width:'200',videoId:YT_ID,playerVars:vars,
+      events:{
+        onReady:e=>{
+          ytReady=true;
+          try{const ifr=e.target.getIframe();if(ifr)ifr.referrerPolicy='strict-origin-when-cross-origin'}catch(_){}
+          e.target.setVolume(Math.round((isMuted?0:parseFloat($('vol').value))*100));
+          if(wantYT&&TRACKS[trackIdx]&&TRACKS[trackIdx].type==='yt'){
+            e.target.playVideo();
+            scheduleAutoplayHint();
+          }
+        },
+        onStateChange:e=>{
+          const tr=TRACKS[trackIdx];
+          if(!tr||tr.type!=='yt')return;
+          if(e.data===YT.PlayerState.PLAYING){
+            clearTimeout(ytFallbackTimer);clearTimeout(ytAutoplayHintTimer);
+            wantYT=false;ytHost.classList.remove('yt-hint');
+            setPlayStateUI(true);
+            const d=ytPlayer.getDuration();if(d>0){tr.duration=d;$('sp-dur').textContent=fmtTime(d)}
+            updateTrackUI();
+          }else if(e.data===YT.PlayerState.BUFFERING){
+            clearTimeout(ytFallbackTimer);
+            $('sp-artist').textContent=kn?'ಲೋಡ್ ಆಗುತ್ತಿದೆ…':'Loading audio…';
+          }else if(e.data===YT.PlayerState.PAUSED){
+            setPlayStateUI(false);
+            updateTrackUI();
+          }else if(e.data===YT.PlayerState.ENDED){
+            ytPlayer.seekTo(0,true);ytPlayer.playVideo();
+          }
+        },
+        onError:e=>{
+          ytFailed=true;
+          ytErrorCode=e&&typeof e.data!=='undefined'?String(e.data):'unknown';
+          clearTimeout(ytFallbackTimer);clearTimeout(ytAutoplayHintTimer);
+          const msg='YouTube error '+ytErrorCode+' — switching to Mangala Melody';
+          if(TRACKS[trackIdx]&&TRACKS[trackIdx].type==='yt'&&(isMusicOn||wantYT)){
+            fallbackToSynth(msg);
+          }else{
+            syncYtBoxVisibility();
+            showToast(msg);
+          }
+        }
+      }
+    });
+  }catch(err){ytFailed=true;ytErrorCode='init';syncYtBoxVisibility()}
+};
+
+function scheduleAutoplayHint(){
+  clearTimeout(ytAutoplayHintTimer);
+  ytAutoplayHintTimer=setTimeout(()=>{
+    if(TRACKS[trackIdx]&&TRACKS[trackIdx].type==='yt'&&ytReady&&ytPlayer&&ytPlayer.getPlayerState){
+      const st=ytPlayer.getPlayerState();
+      if(st!==YT.PlayerState.PLAYING&&st!==YT.PlayerState.BUFFERING){
+        ytHost.classList.add('yt-hint');
+        setPlayStateUI(false);
+        showToast(kn?'ಮೇಲಿನ ವಿಡಿಯೋದಲ್ಲಿ ▶ ಒತ್ತಿ':'Tap ▶ on the mini YouTube video to play');
+      }
+    }
+  },2200);
+}
+
+function music(on){
+  clearTimeout(ytFallbackTimer);clearTimeout(ytAutoplayHintTimer);
+  if(on&&!mp3ProbeDone){
+    waitingForProbe=true;
+    setPlayStateUI(true);
+    $('sp-artist').textContent=kn?'ಹಾಡು ಹುಡುಕಲಾಗುತ್ತಿದೆ…':'Checking song…';
+    clearTimeout(probeGuardTimer);
+    probeGuardTimer=setTimeout(()=>{if(!mp3ProbeDone&&waitingForProbe)finishProbeMissing()},1200);
+    return;
+  }
+  const tr=TRACKS[trackIdx];
+  if(!tr)return;
+  if(tr.type==='mp3'){
+    stopSynth();
+    if(ytReady&&ytPlayer&&ytPlayer.pauseVideo)ytPlayer.pauseVideo();
+    ytHost.classList.add('yt-off');
+    if(on){
+      bgAudio.volume=isMuted?0:parseFloat($('vol').value);
+      const pr=bgAudio.play();
+      if(pr&&pr.catch){
+        pr.then(()=>{setPlayStateUI(true);updateTrackUI()}).catch(()=>{
+          setPlayStateUI(false);updateTrackUI();
+          showToast(kn?'ಹಾಡು ಕೇಳಲು ▶ ಒತ್ತಿ':'Tap ▶ Play to start the song');
+        });
+      }else{setPlayStateUI(true);updateTrackUI()}
+    }else{
+      bgAudio.pause();setPlayStateUI(false);updateTrackUI();
+    }
+  }else if(tr.type==='yt'){
+    stopSynth();bgAudio.pause();
+    if(on){
+      if(ytFailed){
+        fallbackToSynth('YouTube error '+(ytErrorCode||'unavailable')+' — playing Mangala Melody');
+        return;
+      }
+      ensureYouTubeApi();
+      ytHost.classList.remove('yt-off');
+      if(ytReady&&ytPlayer&&ytPlayer.playVideo){
+        ytPlayer.setVolume(Math.round((isMuted?0:parseFloat($('vol').value))*100));
+        ytPlayer.playVideo();setPlayStateUI(true);
+        scheduleAutoplayHint();
+      }else{
+        wantYT=true;setPlayStateUI(true);
+        $('sp-artist').textContent=kn?'ಯೂಟ್ಯೂಬ್ ಲೋಡ್ ಆಗುತ್ತಿದೆ…':'Loading YouTube player…';
+        ytFallbackTimer=setTimeout(()=>{
+          if(wantYT&&!ytReady&&TRACKS[trackIdx]&&TRACKS[trackIdx].type==='yt'&&isMusicOn){
+            fallbackToSynth('YouTube timed out — switching to Mangala Melody');
+          }
+        },8000);
+      }
+    }else{
+      wantYT=false;
+      if(ytReady&&ytPlayer&&ytPlayer.pauseVideo)ytPlayer.pauseVideo();
+      setPlayStateUI(false);
+      updateTrackUI();
+    }
+  }else{
+    bgAudio.pause();
+    if(ytReady&&ytPlayer&&ytPlayer.pauseVideo)ytPlayer.pauseVideo();
+    ytHost.classList.add('yt-off');
+    if(on)startSynth();else{stopSynth();setPlayStateUI(false)}
+  }
+}
+
+function switchTrack(nextIdx){
+  const wasOn=isMusicOn;
+  music(false);
+  trackIdx=(nextIdx+TRACKS.length)%TRACKS.length;
+  updateTrackUI();
+  if(TRACKS[trackIdx].type==='synth')synthSec=0;
+  if(TRACKS[trackIdx].type==='yt')ensureYouTubeApi();
+  updateSeekUI(0,TRACKS[trackIdx].duration);
+  if(wasOn)music(true);
+}
+
+function applyVolume(v){
+  v=Math.max(0,Math.min(1,v));
+  $('vol').value=v;
+  isMuted=v===0;
+  $('vol-ic').innerHTML=isMuted?ICON_MUTE:ICON_VOL;
+  if(out)out.gain.value=v;
+  if(bgAudio)bgAudio.volume=v;
+  if(ytReady&&ytPlayer&&ytPlayer.setVolume)ytPlayer.setVolume(Math.round(v*100));
+}
+
+function updateSeekUI(cur,dur){
+  const pct=dur>0?Math.min(100,Math.max(0,(cur/dur)*100)):0;
+  $('sp-fill').style.width=pct+'%';
+  $('sp-thumb').style.left=pct+'%';
+  $('sp-cur').textContent=fmtTime(cur);
+  $('sp-dur').textContent=fmtTime(dur);
+  $('sp-seek').setAttribute('aria-valuenow',Math.round(pct));
+}
+
+setInterval(()=>{
+  if(!isMusicOn||isSeeking)return;
+  const tr=TRACKS[trackIdx];
+  if(!tr)return;
+  if(tr.type==='mp3'){
+    const d=(isFinite(bgAudio.duration)&&bgAudio.duration>0)?bgAudio.duration:tr.duration;
+    updateSeekUI(bgAudio.currentTime||0,d);
+  }else if(tr.type==='yt'&&ytReady&&ytPlayer&&ytPlayer.getCurrentTime){
+    const d=ytPlayer.getDuration()||tr.duration;
+    updateSeekUI(ytPlayer.getCurrentTime(),d);
+  }else if(tr.type==='synth'){
+    updateSeekUI(synthSec,tr.duration);
+  }
+},300);
+
+/* Spotify Player & Mini YouTube Frame Event Bindings */
+$('play').onclick=()=>music(!isMusicOn);
+$('sp-next').onclick=()=>switchTrack(trackIdx+1);
+$('sp-prev').onclick=()=>{
+  const tr=TRACKS[trackIdx];
+  if(!tr)return;
+  const cur=tr.type==='mp3'?(bgAudio.currentTime||0):((tr.type==='yt'&&ytReady&&ytPlayer&&ytPlayer.getCurrentTime)?ytPlayer.getCurrentTime():synthSec);
+  if(cur>4){
+    if(tr.type==='mp3')bgAudio.currentTime=0;
+    else if(tr.type==='yt'&&ytReady&&ytPlayer.seekTo)ytPlayer.seekTo(0,true);
+    else{synthSec=0;step=0}
+    updateSeekUI(0,tr.duration);
+  }else switchTrack(trackIdx-1);
+};
+$('sp-like').onclick=()=>{
+  const on=$('sp-like').classList.toggle('liked');
+  if(on){petals(10);showToast(kn?'ನಿಮ್ಮ ಮೆಚ್ಚಿನ ಪಟ್ಟಿಗೆ ಸೇರಿಸಲಾಗಿದೆ ♥':'Saved to Favorites ♥')}
+};
+$('sp-mute').onclick=()=>{
+  if(isMuted)applyVolume(lastVol||.72);else{lastVol=parseFloat($('vol').value)||.72;applyVolume(0)}
+};
+$('vol').oninput=()=>applyVolume(parseFloat($('vol').value));
+$('yt-size').onclick=()=>{
+  const c=ytHost.classList.toggle('yt-compact');
+  $('yt-size').textContent=c?'+':'−';
+};
+function toggleMini(){
+  const mini=$('player').classList.toggle('mini');
+  document.body.classList.toggle('player-mini',mini);
+  $('min-ic').innerHTML=mini?'<path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>':'<path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/>';
+}
+$('sp-min').onclick=toggleMini;
+$('sp-toggle-mini').onclick=toggleMini;
+
+/* Scrubbable Spotify Seek Bar */
+const seekEl=$('sp-seek');
+function seekAtClientX(cx){
+  const rect=seekEl.getBoundingClientRect();
+  const frac=Math.max(0,Math.min(1,(cx-rect.left)/rect.width));
+  const tr=TRACKS[trackIdx];
+  if(!tr)return;
+  const dur=tr.type==='mp3'
+    ?((isFinite(bgAudio.duration)&&bgAudio.duration>0)?bgAudio.duration:tr.duration)
+    :((tr.type==='yt'&&ytReady&&ytPlayer&&ytPlayer.getDuration&&ytPlayer.getDuration()>0)?ytPlayer.getDuration():tr.duration);
+  const targetSec=frac*dur;
+  updateSeekUI(targetSec,dur);
+  if(tr.type==='mp3')bgAudio.currentTime=targetSec;
+  else if(tr.type==='yt'&&ytReady&&ytPlayer&&ytPlayer.seekTo)ytPlayer.seekTo(targetSec,true);
+  else{synthSec=targetSec;step=Math.floor(targetSec/.48)}
+}
+seekEl.addEventListener('pointerdown',e=>{isSeeking=true;seekEl.classList.add('dragging');seekEl.setPointerCapture(e.pointerId);seekAtClientX(e.clientX)});
+seekEl.addEventListener('pointermove',e=>{if(isSeeking)seekAtClientX(e.clientX)});
+seekEl.addEventListener('pointerup',()=>{isSeeking=false;seekEl.classList.remove('dragging')});
+seekEl.addEventListener('pointercancel',()=>{isSeeking=false;seekEl.classList.remove('dragging')});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&isMusicOn)music(false)});
+
+/* ================= ROYAL DOOR OPENING SEQUENCE ================= */
+root.style.overflow='hidden';
+$('seal').onclick=()=>{
+  const gate=$('gate');
+  if(gate.classList.contains('unlocking')||gate.classList.contains('open'))return;
+  gate.classList.add('unlocking');
+  music(true);
+  petals(28);
+  setTimeout(()=>{
+    gate.classList.add('open');
+    root.style.overflow='';
+  },340);
+  setTimeout(()=>{
+    if(scrollY<10&&!playing){playing=1;glide()}
+  },2600);
+};
+
+/* ================= INTERACTIVE INFO CARDS ================= */
+let blessTotal=108;
+$('bless').onclick=()=>{
+  blessTotal++;$('bless-num').textContent=blessTotal;
+  petals(28);
+  showToast(kn?'ನಿಮ್ಮ ಶುಭಾಶೀರ್ವಾದಕ್ಕೆ ಧನ್ಯವಾದಗಳು 🌼':'Thank you for your warm blessings! 🌼');
+};
+
+$('copy-addr').onclick=()=>{
+  const addr='Veerabhadra Temple, Bestara Pete, Kittur, Karnataka';
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(addr).then(()=>showToast(kn?'ವಿಳಾಸ ಕಾಪಿ ಮಾಡಲಾಗಿದೆ 📋':'Address copied to clipboard! 📋')).catch(()=>showToast(addr));
+  }else showToast(addr);
+};
+
+$('ics-btn').onclick=()=>{
+  const ics=[
+    'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//MarutiKaveri//Engagement//EN','BEGIN:VEVENT',
+    'DTSTART:20270129T053000Z','DTEND:20270129T083000Z',
+    'SUMMARY:Maruti & Kaveri Engagement Ceremony',
+    'LOCATION:Veerabhadra Temple, Bestara Pete, Kittur, Karnataka',
+    'DESCRIPTION:With the blessings of our elders, you are warmly invited to the engagement ceremony of Maruti & Kaveri.',
+    'END:VEVENT','END:VCALENDAR'
+  ].join('\r\n');
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar;charset=utf-8'}));
+  a.download='Maruti-Kaveri-Engagement.ics';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+  showToast(kn?'ಕ್ಯಾಲೆಂಡರ್ ಫೈಲ್ ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ 📅':'Calendar invite (.ics) downloaded 📅');
+};
+
+$('share').addEventListener('click',e=>{
+  if(navigator.share){
+    e.preventDefault();
+    navigator.share({title:'Maruti & Kaveri Engagement',text:INVITE_TEXT,url:SITE_LINK||undefined}).catch(()=>{});
+  }
+});
+
+/* ================= SCROLL FILM & COUNTDOWN ================= */
+const caps=[
+  ['The lamps are lit in Kittur','ಕಿತ್ತೂರಿನಲ್ಲಿ ದೀಪಗಳು ಬೆಳಗಿವೆ'],
+  ['Maruti and Kaveri arrive','ಮಾರುತಿ ಮತ್ತು ಕಾವೇರಿಯ ಆಗಮನ'],
+  ['Kaveri garlands Maruti','ಕಾವೇರಿಯಿಂದ ಮಾರುತಿಗೆ ಹೂಮಾಲೆ'],
+  ['Maruti garlands Kaveri','ಮಾರುತಿಯಿಂದ ಕಾವೇರಿಗೆ ಹೂಮಾಲೆ'],
+  ['Maruti adorns Kaveri with the ring','ಮಾರುತಿಯಿಂದ ಕಾವೇರಿಗೆ ಉಂಗುರ ಧಾರಣೆ'],
+  ['Kaveri adorns Maruti with the ring','ಕಾವೇರಿಯಿಂದ ಮಾರುತಿಗೆ ಉಂಗುರ ಧಾರಣೆ'],
+  ['Come, bless us','ಬನ್ನಿ, ನಮ್ಮನ್ನು ಆಶೀರ್ವದಿಸಿ']
+];
+let cheered=0,kn=0,shown=-1;
+const part=(p,a,b)=>{const t=Math.min(1,Math.max(0,(p-a)/(b-a)));return t*t*(3-2*t)};
+const smoother=(p,a,b)=>{const t=Math.min(1,Math.max(0,(p-a)/(b-a)));return t*t*t*(t*(t*6-15)+10)};
+const filmEl=$('film'),progEl=$('prog'),titleEl=$('title'),infoEl=$('info'),capEl=$('cap');
+function draw(){const p=Math.min(1,Math.max(0,-filmEl.getBoundingClientRect().top/(filmEl.offsetHeight-innerHeight)));window.P=p;
+progEl.style.width=p*100+'%';titleEl.style.opacity=1-part(p,.03,.12);
+const infoOp=part(p,.87,.93);infoEl.style.opacity=infoOp;infoEl.classList.toggle('show',infoOp>.2);
+if(p>.83&&!cheered){cheered=1;petals(28)}else if(p<.65)cheered=0;
+const i=p<.10?0:p<.27?1:p<.41?2:p<.55?3:p<.71?4:p<.85?5:6;
+if(i!=shown){shown=i;capEl.style.opacity=0;capEl.style.transform='translateY(14px)';setTimeout(()=>{if(shown>=0&&caps[shown])capEl.textContent=caps[shown][kn];capEl.style.opacity=1;capEl.style.transform=''},220)}}
+addEventListener('scroll',draw,{passive:true});addEventListener('resize',draw);draw();
+let playing=0;function glide(){if(!playing)return;const end=filmEl.offsetHeight-innerHeight;if(scrollY>=end){playing=0;return}scrollBy(0,Math.max(1.8,end/2050));requestAnimationFrame(glide)}
+$('auto').onclick=()=>{playing=!playing;if(playing){if(scrollY>=filmEl.offsetHeight-innerHeight-5)scrollTo(0,0);glide()}};
+['wheel','touchstart'].forEach(e=>addEventListener(e,ev=>{if(ev.target!=$('auto'))playing=0},{passive:true}));
+const io=new IntersectionObserver(a=>a.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+function count(){
+  let d=Math.max(0,new Date('2027-01-29T11:00:00+05:30')-Date.now())/1000|0;
+  const v=[d/86400|0,d/3600%24|0,d/60%60|0,d%60];
+  const l=kn?['ದಿನ','ಗಂಟೆ','ನಿಮಿಷ','ಸೆಕೆಂಡ್']:['Days','Hours','Minutes','Seconds'];
+  $('cd').innerHTML=v.map((n,i)=>`<div class="cd-tile"><b>${String(n).padStart(2,'0')}</b><span>${l[i]}</span></div>`).join('');
+}
+count();setInterval(count,1000);
+$('lang').onclick=()=>{
+  kn=1-kn;
+  document.querySelectorAll('[data-kn]').forEach(e=>{e.dataset.en??=e.textContent;e.textContent=kn?e.dataset.kn:e.dataset.en});
+  $('lang').textContent=kn?'English':'ಕನ್ನಡ';
+  if(shown>=0&&caps[shown])capEl.textContent=caps[shown][kn];
+  updateTrackUI();count();
+};
+updateTrackUI();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script>
+try{
+const T=THREE,V=T.Vector3,Q=T.Quaternion,M4=T.Matrix4,rnd=Math.random;
+/* Adaptive tier for phones & low-end PCs */
+const isMobile=/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const lowEnd=isMobile||(navigator.hardwareConcurrency||4)<=4||innerWidth<900;
+
+const R=new T.WebGLRenderer({canvas:$('gl'),antialias:!lowEnd,powerPreference:'high-performance'});
+const S=new T.Scene,C=new T.PerspectiveCamera(48,1,.06,200);
+const maxAniso=lowEnd?2:Math.min(4,R.capabilities.getMaxAnisotropy()||2);
+let curDPR=Math.min(devicePixelRatio,lowEnd?1:1.35);
+R.setPixelRatio(curDPR);
+R.shadowMap.enabled=true;
+R.shadowMap.type=lowEnd?T.PCFShadowMap:T.PCFSoftShadowMap;
+R.toneMapping=T.ACESFilmicToneMapping;
+R.toneMappingExposure=1.02;
+S.fog=new T.FogExp2(0x21081c,.014);
+
+/* ===== HIGH-CRAFT PROCEDURAL TEXTURES ===== */
+function mkCanvas(w,h,fn){const c=document.createElement('canvas');c.width=w;c.height=h;fn(c.getContext('2d'),w,h);return c}
+function mkTex(c,repX=1,repY=1,clamp=false){
+  const tx=new T.CanvasTexture(c);
+  tx.wrapS=tx.wrapT=clamp?T.ClampToEdgeWrapping:T.RepeatWrapping;
+  if(!clamp)tx.repeat.set(repX,repY);
+  tx.anisotropy=maxAniso;return tx;
+}
+
+/* 1. INDIAN ANIME CHARACTER FACE PAINTER (Open Eyes & Smiling Blink Texture Pair)
+   SphereGeometry uses phiStart = -PI/2 so canvas (0.5, 0.5) maps EXACTLY to +Z nose center! */
+function makeAnimeFaceTex(bride,blink){
+  const W=1024,H=512;
+  return mkTex(mkCanvas(W,H,(g,w,h)=>{
+    const baseHex=bride?'#d6966e':'#c2805a';
+    const shadeHex=bride?'#b97852':'#a46442';
+    g.fillStyle=baseHex;g.fillRect(0,0,w,h);
+
+    /* Soft warm face luminosity gradient & hairline/chin shading */
+    const fg=g.createRadialGradient(w*.5,h*.48,20,w*.5,h*.50,240);
+    fg.addColorStop(0,bride?'#e5aa84':'#d3936c');
+    fg.addColorStop(.7,baseHex);
+    fg.addColorStop(1,shadeHex);
+    g.fillStyle=fg;g.fillRect(0,0,w,h);
+
+    /* Subtle Anime Cheek Blush (soft rose-peach glow + tiny delicate hatch strokes) */
+    for(const side of[-1,1]){
+      const bx=w*(.5+side*.076),by=h*.545;
+      const bg=g.createRadialGradient(bx,by,2,bx,by,42);
+      bg.addColorStop(0,bride?'rgba(235,105,115,0.36)':'rgba(210,105,95,0.18)');
+      bg.addColorStop(1,'rgba(235,105,115,0)');
+      g.fillStyle=bg;g.beginPath();g.arc(bx,by,42,0,6.283);g.fill();
+      if(bride){
+        g.strokeStyle='rgba(225,95,108,0.22)';g.lineWidth=1.8;
+        for(let s=-1;s<=1;s++){g.beginPath();g.moveTo(bx+s*9-3,by+4);g.lineTo(bx+s*9+3,by-4);g.stroke()}
+      }
+    }
+
+    /* Subtle anime nose-bridge highlight & tiny soft shadow under nose */
+    const ng=g.createRadialGradient(w*.5,h*.522,1,w*.5,h*.526,14);
+    ng.addColorStop(0,'rgba(165,92,62,0.28)');ng.addColorStop(1,'rgba(165,92,62,0)');
+    g.fillStyle=ng;g.beginPath();g.arc(w*.5,h*.525,14,0,6.283);g.fill();
+
+    /* === EXPRESSIVE INDIAN ANIME EYES === */
+    for(const side of[-1,1]){
+      const ex=w*(.5+side*.052),ey=h*.468;
+      const ew=bride?33:30,eh=bride?28:22;
+      g.save();g.translate(ex,ey);
+
+      if(!blink){
+        /* Sclera Almond Shape */
+        g.beginPath();
+        g.moveTo(-side*ew*.92,eh*.12);
+        g.bezierCurveTo(-side*ew*.55,-eh*.95, side*ew*.55,-eh*.95, side*ew*.95,-eh*.08);
+        g.bezierCurveTo( side*ew*.55, eh*.82,-side*ew*.55, eh*.80,-side*ew*.92, eh*.12);
+        g.closePath();
+        g.save();g.clip();
+        g.fillStyle='#fffdf8';g.fillRect(-ew,-eh,ew*2,eh*2);
+
+        /* Soft upper-lid anime cast shadow across sclera */
+        const sh=g.createLinearGradient(0,-eh,0,eh*.1);
+        sh.addColorStop(0,'rgba(120,95,125,0.42)');sh.addColorStop(1,'rgba(120,95,125,0)');
+        g.fillStyle=sh;g.fillRect(-ew,-eh,ew*2,eh*1.1);
+
+        /* Large Expressive Indian Anime Iris (Deep Espresso -> Luminous Warm Amber Lower Glow) */
+        const ir=bride?18.5:15.5,iy=bride?1:0;
+        const ig=g.createLinearGradient(0,iy-ir,0,iy+ir);
+        ig.addColorStop(0,'#120706');
+        ig.addColorStop(.42,'#2c140c');
+        ig.addColorStop(.78,bride?'#78411f':'#69381a');
+        ig.addColorStop(1,bride?'#b66f34':'#9a5a26');
+        g.fillStyle=ig;g.beginPath();g.ellipse(0,iy,ir*.94,ir*1.06,0,0,6.283);g.fill();
+
+        /* Limbal dark outer iris ring */
+        g.strokeStyle='#0d0504';g.lineWidth=2.6;
+        g.beginPath();g.ellipse(0,iy,ir*.94,ir*1.06,0,0,6.283);g.stroke();
+
+        /* Deep Pupil */
+        g.fillStyle='#090404';g.beginPath();g.ellipse(0,iy-1,ir*.45,ir*.52,0,0,6.283);g.fill();
+
+        /* Luminous anime lower iris crescent highlight */
+        g.fillStyle='rgba(255,212,148,0.45)';
+        g.beginPath();g.ellipse(0,iy+ir*.52,ir*.52,ir*.24,0,0,6.283);g.fill();
+
+        /* Crisp Twin Anime White Catchlights (instant anime life!) */
+        g.fillStyle='#ffffff';
+        g.beginPath();g.ellipse(-ir*.34,iy-ir*.36,ir*.28,ir*.22,-.35,0,6.283);g.fill();
+        g.beginPath();g.arc(ir*.32,iy+ir*.28,ir*.13,0,6.283);g.fill();
+        g.restore();
+
+        /* Lower Kajal Waterline */
+        g.strokeStyle=bride?'rgba(26,12,12,0.72)':'rgba(32,16,12,0.45)';
+        g.lineWidth=bride?2.8:1.8;g.lineCap='round';
+        g.beginPath();
+        g.moveTo(-side*ew*.78,eh*.35);
+        g.quadraticCurveTo(0,eh*.78,side*ew*.82,eh*.22);
+        g.stroke();
+
+        /* Bold Graceful Upper Anime Eyelash & Kajal Wing */
+        g.fillStyle='#120808';
+        g.beginPath();
+        g.moveTo(-side*ew*.96,eh*.08);
+        g.bezierCurveTo(-side*ew*.55,-eh*1.08, side*ew*.58,-eh*1.06, side*ew*1.12,-eh*.26);
+        g.lineTo(side*ew*1.02,-eh*.02);
+        g.bezierCurveTo(side*ew*.52,-eh*.76,-side*ew*.52,-eh*.78,-side*ew*.88,eh*.16);
+        g.closePath();g.fill();
+
+        if(bride){
+          /* Delicate extra anime outer lash flicks */
+          g.strokeStyle='#120808';g.lineWidth=2.6;
+          g.beginPath();g.moveTo(side*ew*.95,-eh*.18);g.lineTo(side*ew*1.20,-eh*.42);g.stroke();
+          g.beginPath();g.moveTo(side*ew*.82,-eh*.42);g.lineTo(side*ew*1.06,-eh*.66);g.stroke();
+        }
+      }else{
+        /* Closed Happy Anime Blink Curve */
+        g.strokeStyle='#140808';g.lineWidth=bride?4.8:3.8;g.lineCap='round';
+        g.beginPath();
+        g.moveTo(-side*ew*.86,eh*.18);
+        g.quadraticCurveTo(0,-eh*.38,side*ew*.95,eh*.14);
+        g.stroke();
+      }
+
+      /* Delicate Double-Eyelid Crease */
+      g.strokeStyle='rgba(128,72,52,0.55)';g.lineWidth=1.8;g.lineCap='round';
+      g.beginPath();
+      g.moveTo(-side*ew*.72,-eh*.98);
+      g.quadraticCurveTo(0,-eh*1.32,side*ew*.78,-eh*.92);
+      g.stroke();
+
+      /* Expressive Tapered Eyebrows */
+      g.fillStyle='#190c09';
+      const by=-eh*(bride?1.45:1.58);
+      g.beginPath();
+      g.moveTo(-side*ew*.95,by+4);
+      g.quadraticCurveTo(side*ew*.15,by-(bride?12:10),side*ew*1.02,by+(bride?2:5));
+      g.quadraticCurveTo(side*ew*.15,by-(bride?4:1),-side*ew*.95,by+(bride?9:12));
+      g.closePath();g.fill();
+      g.restore();
+    }
+
+    /* === WARM ANIME SMILE & TRADITIONAL INDIAN DETAILS === */
+    const mx=w*.5,my=h*.592;
+    if(bride){
+      /* Soft Rose-Crimson Anime Lips + Delicate Lower-Lip Highlight */
+      g.fillStyle='#cc4c5c';
+      g.beginPath();
+      g.moveTo(mx-22,my);
+      g.quadraticCurveTo(mx-8,my-7,mx,my-3);
+      g.quadraticCurveTo(mx+8,my-7,mx+22,my);
+      g.quadraticCurveTo(mx,my+13,mx-22,my);
+      g.closePath();g.fill();
+      g.strokeStyle='#7a1e2b';g.lineWidth=2.0;g.lineCap='round';
+      g.beginPath();g.moveTo(mx-23,my-1);g.quadraticCurveTo(mx,my+6,mx+23,my-1);g.stroke();
+      g.fillStyle='rgba(255,220,224,0.55)';
+      g.beginPath();g.ellipse(mx+4,my+5,6,2.2,0,0,6.283);g.fill();
+
+      /* Traditional Crimson Teardrop Bindi + Gold Halo Dot */
+      g.fillStyle='#c40e24';
+      g.beginPath();
+      g.moveTo(mx,h*.382);
+      g.bezierCurveTo(mx+8,h*.396,mx+6,h*.412,mx,h*.412);
+      g.bezierCurveTo(mx-6,h*.412,mx-8,h*.396,mx,h*.382);
+      g.fill();
+      g.fillStyle='#ffd260';g.beginPath();g.arc(mx,h*.418,2.6,0,6.283);g.fill();
+    }else{
+      /* Groom's Confident Warm Anime Smile */
+      g.strokeStyle='#6e3428';g.lineWidth=2.6;g.lineCap='round';
+      g.beginPath();g.moveTo(mx-22,my-1);g.quadraticCurveTo(mx,my+8,mx+22,my-1);g.stroke();
+      g.fillStyle='rgba(175,86,74,0.42)';
+      g.beginPath();g.ellipse(mx,my+5,14,3.5,0,0,6.283);g.fill();
+
+      /* Groom's Refined Stylized Indian Mustache */
+      g.fillStyle='#190c09';
+      for(const s of[-1,1]){
+        g.beginPath();
+        g.moveTo(mx,my-13);
+        g.bezierCurveTo(mx+s*14,my-18,mx+s*30,my-10,mx+s*34,my-3);
+        g.bezierCurveTo(mx+s*22,my-2,mx+s*10,my-6,mx,my-6);
+        g.closePath();g.fill();
+      }
+      /* Traditional Auspicious Crimson & Sandalwood Tilak */
+      g.fillStyle='#f6d488';g.fillRect(mx-5,h*.358,10,32);
+      g.fillStyle='#cc1626';g.fillRect(mx-2.6,h*.362,5.2,26);
+    }
+  }),1,1,true);
+}
+
+/* 2. Polished Temple Granite Courtyard Tiles */
+const floorAlbedo=mkTex(mkCanvas(256,256,(g,w,h)=>{
+  g.fillStyle='#240f15';g.fillRect(0,0,w,h);
+  for(let y=0;y<4;y++)for(let x=0;x<4;x++){
+    const s=32+((x*7+y*13)%9)*2;
+    g.fillStyle=`rgb(${s+16},${s-8},${s-3})`;
+    g.fillRect(x*64+2,y*64+2,60,60);
+  }
+  for(let i=0;i<1600;i++){
+    g.fillStyle=rnd()>.5?'rgba(255,215,175,0.05)':'rgba(10,3,8,0.15)';
+    g.fillRect(rnd()*w,rnd()*h,1.5,1.5);
+  }
+  g.strokeStyle='rgba(10,3,7,0.85)';g.lineWidth=2.5;
+  for(let i=0;i<=4;i++){g.beginPath();g.moveTo(i*64,0);g.lineTo(i*64,h);g.moveTo(0,i*64);g.lineTo(w,i*64);g.stroke()}
+}),22,22);
+
+const floorBump=mkTex(mkCanvas(256,256,(g,w,h)=>{
+  g.fillStyle='#b8b8b8';g.fillRect(0,0,w,h);
+  for(let i=0;i<900;i++){const v=155+Math.floor(rnd()*60);g.fillStyle=`rgb(${v},${v},${v})`;g.fillRect(rnd()*w,rnd()*h,2,2)}
+  g.strokeStyle='#222';g.lineWidth=3;
+  for(let i=0;i<=4;i++){g.beginPath();g.moveTo(i*64,0);g.lineTo(i*64,h);g.moveTo(0,i*64);g.lineTo(w,i*64);g.stroke()}
+}),22,22);
+
+/* 3. Carved South Indian Temple Sandstone */
+const stoneTex=mkTex(mkCanvas(256,256,(g,w,h)=>{
+  g.fillStyle='#9b5a3e';g.fillRect(0,0,w,h);
+  for(let r=0;r<8;r++){
+    const bh=h/8,off=(r%2)*32;
+    for(let x=-32;x<w;x+=64){
+      const d=Math.floor(rnd()*18-9);
+      g.fillStyle=`rgb(${155+d},${90+d},${62+d})`;
+      g.fillRect(x+off+1,r*bh+1,62,bh-2);
+    }
+    /* Delicate carved cornice accent stripe */
+    if(r%2===0){g.fillStyle='rgba(255,212,155,0.12)';g.fillRect(0,r*bh+2,w,3)}
+  }
+  for(let i=0;i<1400;i++){g.fillStyle=rnd()>.5?'rgba(255,215,175,0.06)':'rgba(35,14,9,0.12)';g.fillRect(rnd()*w,rnd()*h,2,2)}
+}),3,2);
+
+const stoneBump=mkTex(mkCanvas(256,256,(g,w,h)=>{
+  g.fillStyle='#c0c0c0';g.fillRect(0,0,w,h);
+  g.strokeStyle='#343434';g.lineWidth=2.5;
+  for(let r=0;r<8;r++){
+    const bh=h/8,off=(r%2)*32;
+    g.beginPath();g.moveTo(0,r*bh);g.lineTo(w,r*bh);g.stroke();
+    for(let x=-32;x<w;x+=64){g.beginPath();g.moveTo(x+off,r*bh);g.lineTo(x+off,(r+1)*bh);g.stroke()}
+  }
+}),3,2);
+
+/* 4. Hammered Brass / Gold Filigree Bump */
+const metalBump=mkTex(mkCanvas(128,128,(g,w,h)=>{
+  g.fillStyle='#808080';g.fillRect(0,0,w,h);
+  for(let i=0;i<240;i++){
+    const x=rnd()*w,y=rnd()*h,r=2+rnd()*4;
+    const gr=g.createRadialGradient(x,y,0,x,y,r);
+    gr.addColorStop(0,'rgba(220,220,220,0.22)');gr.addColorStop(1,'rgba(90,90,90,0)');
+    g.fillStyle=gr;g.beginPath();g.arc(x,y,r,0,6.283);g.fill();
+  }
+  g.strokeStyle='rgba(235,235,235,0.28)';g.lineWidth=1.2;
+  for(let y=12;y<h;y+=24){g.beginPath();g.moveTo(0,y);for(let x=0;x<=w;x+=12)g.lineTo(x,y+Math.sin(x*.5)*3);g.stroke()}
+}),3,3);
+
+/* 5. High-Craft Kanjeevaram Silk & Zari Brocade Fabrics */
+function makeSilkTexture(base,accent,zari,borderBand){
+  return mkTex(mkCanvas(512,512,(g,w,h)=>{
+    g.fillStyle=base;g.fillRect(0,0,w,h);
+    for(let y=0;y<h;y+=2){g.fillStyle=y%4?'rgba(255,255,255,0.032)':'rgba(0,0,0,0.042)';g.fillRect(0,y,w,1)}
+    for(let x=0;x<w;x+=4){g.fillStyle='rgba(255,235,190,0.02)';g.fillRect(x,0,1,h)}
+    g.fillStyle=zari;
+    for(let y=28;y<h-(borderBand?112:18);y+=48){
+      for(let x=(y/48)%2?24:0;x<w;x+=48){
+        g.save();g.translate(x,y);g.globalAlpha=.48;
+        g.beginPath();g.moveTo(0,-7);g.lineTo(5,0);g.lineTo(0,7);g.lineTo(-5,0);g.closePath();g.fill();
+        g.fillStyle=accent;g.beginPath();g.arc(0,0,2.2,0,6.283);g.fill();
+        g.restore();g.fillStyle=zari;
+      }
+    }
+    if(borderBand){
+      g.fillStyle=accent;g.fillRect(0,h-104,w,104);
+      g.fillStyle=zari;g.fillRect(0,h-104,w,7);g.fillRect(0,h-14,w,7);g.fillRect(0,h-84,w,3);
+      for(let x=0;x<w;x+=32){
+        g.beginPath();g.moveTo(x,h-104);g.lineTo(x+16,h-126);g.lineTo(x+32,h-104);g.closePath();g.fill();
+        g.beginPath();g.arc(x+16,h-50,11,0,6.283);g.strokeStyle=zari;g.lineWidth=3;g.stroke();
+        g.beginPath();g.arc(x+16,h-50,4,0,6.283);g.fill();
+      }
+    }
+  }),2,1);
+}
+const fabricBump=mkTex(mkCanvas(128,128,(g,w,h)=>{
+  g.fillStyle='#808080';g.fillRect(0,0,w,h);
+  for(let y=0;y<h;y+=2)for(let x=0;x<w;x+=2){const v=((x+y)%4===0)?154:112;g.fillStyle=`rgb(${v},${v},${v})`;g.fillRect(x,y,2,2)}
+}),6,6);
+
+const sareeTex=makeSilkTexture('#0d6340','#841026','#f0c154',true);
+const crimsonTex=makeSilkTexture('#861128','#500816','#f0c154',true);
+const ivoryTex=makeSilkTexture('#e7d8b8','#c8b082','#dab048',true);
+
+/* 6. Lotus Rangoli + Optical Diamond Sparkle + Warm Flame Halo */
+const rangoliTex=mkTex(mkCanvas(512,512,(g,w,h)=>{
+  g.translate(256,256);
+  const rings=[
+    {r:240,n:32,c:'#f58b00',rx:11,ry:32},{r:206,n:28,c:'#f8ecd4',rx:8,ry:25},
+    {r:172,n:22,c:'#cc1845',rx:12,ry:28},{r:136,n:18,c:'#f5be3a',rx:10,ry:24},
+    {r:98,n:14,c:'#187d52',rx:9,ry:20},{r:62,n:10,c:'#e64e1e',rx:8,ry:16}
+  ];
+  g.strokeStyle='rgba(248,216,120,0.65)';g.lineWidth=2.5;
+  [248,215,180,144,106].forEach(rad=>{g.beginPath();g.arc(0,0,rad,0,6.283);g.stroke()});
+  rings.forEach(k=>{
+    g.fillStyle=k.c;
+    for(let i=0;i<k.n;i++){
+      g.save();g.rotate(i*6.2832/k.n);
+      g.beginPath();g.ellipse(0,k.r-k.ry*.6,k.rx,k.ry,0,0,6.283);g.fill();
+      g.restore();
+    }
+  });
+  g.fillStyle='#cc1845';g.beginPath();g.arc(0,0,18,0,6.283);g.fill();
+  g.fillStyle='#f8d97c';g.beginPath();g.arc(0,0,8,0,6.283);g.fill();
+}));
+
+const sparkleTex=mkTex(mkCanvas(96,96,(g,w,h)=>{
+  g.translate(48,48);
+  const gr=g.createRadialGradient(0,0,0,0,0,44);
+  gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.22,'rgba(255,244,205,0.85)');gr.addColorStop(.55,'rgba(255,198,86,0.22)');gr.addColorStop(1,'rgba(255,180,50,0)');
+  g.fillStyle=gr;g.beginPath();g.arc(0,0,45,0,6.283);g.fill();
+  g.fillStyle='rgba(255,252,235,0.96)';
+  for(let a=0;a<2;a++){
+    g.save();g.rotate(a*Math.PI/2);
+    g.beginPath();g.moveTo(0,-46);g.quadraticCurveTo(3,-3,46,0);g.quadraticCurveTo(3,3,0,46);g.quadraticCurveTo(-3,3,-46,0);g.quadraticCurveTo(-3,-3,0,-46);g.fill();
+    g.restore();
+  }
+}));
+
+const haloTex=mkTex(mkCanvas(64,64,(g,w,h)=>{
+  const gr=g.createRadialGradient(32,32,2,32,32,31);
+  gr.addColorStop(0,'rgba(255,235,175,0.95)');gr.addColorStop(.35,'rgba(255,155,48,0.45)');gr.addColorStop(.7,'rgba(255,95,20,0.12)');gr.addColorStop(1,'rgba(255,80,10,0)');
+  g.fillStyle=gr;g.fillRect(0,0,w,h);
+}));
+
+/* 7. Soft Marigold Flower Petal Texture (eliminates faceted golf-ball look!) */
+const flowerTex=mkTex(mkCanvas(128,128,(g,w,h)=>{
+  g.translate(64,64);
+  const gr=g.createRadialGradient(0,0,6,0,0,62);
+  gr.addColorStop(0,'#fff8e6');gr.addColorStop(.55,'#ffe8bc');gr.addColorStop(1,'#c78d58');
+  g.fillStyle=gr;g.fillRect(-64,-64,128,128);
+  for(let r=12;r<=54;r+=12){
+    const cnt=Math.round(r*.45);
+    for(let i=0;i<cnt;i++){
+      const a=i*6.283/cnt+r;
+      g.fillStyle=i%2?'rgba(255,255,255,0.32)':'rgba(140,70,20,0.22)';
+      g.beginPath();g.ellipse(Math.cos(a)*r,Math.sin(a)*r,8,4.5,a,0,6.283);g.fill();
+    }
+  }
+}));
+
+/* ===== FAST, BALANCED STANDARD MATERIALS (ZERO BODY GLOW, CLEAN ANIME SHADING) ===== */
+const M=(c,r=.68,m=0,x={})=>new T.MeshStandardMaterial({color:c,roughness:r,metalness:m,envMapIntensity:.38,...x});
+
+const gold=M(0xf8c252,.20,.96,{bumpMap:metalBump,bumpScale:.006,envMapIntensity:1.15});
+const goldPure=M(0xffd062,.14,1,{envMapIntensity:1.38});
+const brass=M(0xc98836,.30,.9,{bumpMap:metalBump,bumpScale:.012,envMapIntensity:1.0});
+const stone=M(0xb47256,.88,.02,{map:stoneTex,bumpMap:stoneBump,bumpScale:.032,envMapIntensity:.2});
+const trim=M(0xd69f6a,.74,.05,{bumpMap:stoneBump,bumpScale:.018,envMapIntensity:.25});
+const redSilk=M(0xffffff,.74,.04,{map:crimsonTex,bumpMap:fabricBump,bumpScale:.01,envMapIntensity:.28});
+const greenSilk=M(0xffffff,.72,.05,{map:sareeTex,bumpMap:fabricBump,bumpScale:.01,envMapIntensity:.30});
+const ivorySilk=M(0xffffff,.76,.03,{map:ivoryTex,bumpMap:fabricBump,bumpScale:.01,envMapIntensity:.25});
+const velvet=M(0x720a1e,.94,0,{envMapIntensity:.18});
+const leafMat=M(0x286e28,.56,.02,{envMapIntensity:.28});
+const vineMat=M(0x225a22,.72,0,{envMapIntensity:.2});
+const flameCore=new T.MeshBasicMaterial({color:0xfff4cc,toneMapped:false});
+const glowMat=new T.MeshBasicMaterial({color:0xffb24c});
+
+function add(g,m,x=0,y=0,z=0,p=S,cast=false,recv=true){const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=cast;o.receiveShadow=recv;p.add(o);return o}
+const box=(a,b,c)=>new T.BoxGeometry(a,b,c);
+const ball=(r,ws=22,hs=16)=>new T.SphereGeometry(r,ws,hs);
+const cyl=(a,b,h,s=22)=>new T.CylinderGeometry(a,b,h,s);
+const hoop=(r,t,arc,ts=12,rs=36)=>new T.TorusGeometry(r,t,ts,rs,arc);
+const lathe=(pts,seg=36)=>new T.LatheGeometry(pts.map(v=>new T.Vector2(...v)),seg);
+
+/* ===== CALM TEMPLE IBL (WARM GOLD REFLECTIONS, CLEAN SKIN) ===== */
+const E=new T.Scene;E.background=new T.Color(0x1b0916);
+[[0xffc876,7,6,8,2.6],[0xff7e3e,-7,3,4,2.0],[0x8294eb,0,11,-7,3.0],[0xffe6b2,2,4,7,1.2]]
+  .forEach(([c,x,y,z,r])=>add(ball(r,12,8),new T.MeshBasicMaterial({color:c}),x,y,z,E,false,false));
+S.environment=new T.PMREMGenerator(R).fromScene(E,.045).texture;
+
+/* ===== TWILIGHT SKY DOME & STARS ===== */
+const vs='varying vec3 v,n,e;varying vec2 u;void main(){v=position;u=uv;n=normalMatrix*normal;vec4 m=modelViewMatrix*vec4(position,1.);e=-m.xyz;gl_Position=projectionMatrix*m;}';
+const head='varying vec3 v,n,e;varying vec2 u;void main(){';
+S.add(new T.Mesh(new T.SphereGeometry(92,32,16),new T.ShaderMaterial({side:T.BackSide,vertexShader:vs,fragmentShader:head+'float h=normalize(v).y;vec3 c=mix(vec3(.78,.30,.14),vec3(.21,.05,.20),smoothstep(0.,.22,h));gl_FragColor=vec4(mix(c,vec3(.012,.015,.068),smoothstep(.17,.64,h)),1.);}'})));
+const st=[];const starCount=lowEnd?300:580;
+for(let i=0;i<starCount;i++){const a=rnd()*6.283,h=.22+rnd()*.74,r=82*Math.sqrt(1-h*h);st.push(r*Math.cos(a),82*h,r*Math.sin(a))}
+const sg=new T.BufferGeometry;sg.setAttribute('position',new T.Float32BufferAttribute(st,3));
+S.add(new T.Points(sg,new T.PointsMaterial({size:.24,color:0xfff2d2,fog:false,transparent:true,opacity:.85})));
+
+/* ===== BALANCED CINEMATIC LIGHTING (1 SHADOW PASS = CRISP + FAST) ===== */
+S.add(new T.HemisphereLight(0x9484ce,0x401c10,.36));
+
+const sun=new T.DirectionalLight(0xffcc90,.96);
+sun.position.set(5.2,9.8,7.8);
+sun.castShadow=true;
+const shRes=lowEnd?1024:2048;
+sun.shadow.mapSize.set(shRes,shRes);
+sun.shadow.bias=-.0005;
+sun.shadow.normalBias=.024;
+Object.assign(sun.shadow.camera,{left:-7.5,right:7.5,top:9.5,bottom:-2.5,near:2,far:28});
+S.add(sun);
+
+const rimLight=new T.DirectionalLight(0xa2baff,.34);
+rimLight.position.set(-4.5,5.5,-6);
+S.add(rimLight);
+
+const aisleLight=new T.PointLight(0xff963a,.52,12,2);
+aisleLight.position.set(0,2.5,4.6);
+S.add(aisleLight);
+
+const macroLight=new T.PointLight(0xffe4b6,0,3.2,2);
+macroLight.position.set(.28,1.90,2.70);
+S.add(macroLight);
+
+/* ===== GRANITE FLOOR, MANDAP PLINTH, COURTYARD WALLS & RANGOLI ===== */
+const floor=add(new T.CircleGeometry(70,48),M(0xffffff,.42,.10,{map:floorAlbedo,bumpMap:floorBump,bumpScale:.016,envMapIntensity:.42}),0,0,0,S,false,true);
+floor.rotation.x=-Math.PI/2;
+add(box(7.8,.16,5.2),M(0x40181e,.5,.08,{map:floorAlbedo,bumpMap:floorBump,bumpScale:.014}),0,.08,-1.0,S,false,true);
+add(box(8.05,.04,5.45),gold,0,.02,-1.0,S,false,true);
+
+const rangoli=add(new T.CircleGeometry(2.35,48),M(0xffffff,.9,0,{map:rangoliTex,transparent:true,depthWrite:false,envMapIntensity:.14}),0,.015,3.75,S,false,true);
+rangoli.rotation.x=-Math.PI/2;
+
+/* Temple Courtyard Perimeter Walls & Colonnades (eliminates empty void on left/right!) */
+for(const sx of[-1,1]){
+  add(box(14,2.8,.8),stone,sx*11.5,1.4,-11.5);
+  add(box(14.4,.28,1.1),trim,sx*11.5,2.92,-11.5);
+  add(box(.8,2.6,22),stone,sx*11.5,1.3,-1.0);
+  add(box(1.1,.28,22.4),trim,sx*11.5,2.72,-1.0);
+  /* Side temple colonnade pillars along courtyard */
+  for(let cz=-8;cz<=6;cz+=3.5){
+    add(cyl(.22,.26,3.4,12),trim,sx*9.2,1.7,cz);
+    add(box(.7,.26,.7),stone,sx*9.2,3.45,cz);
+  }
+}
+
+/* ===== MANDAP, DRAPED SILK CURTAINS, TEMPLE BELL & BANANA STALKS ===== */
+const pilGeo=lathe([
+  [0,0],[.56,0],[.56,.22],[.48,.3],[.36,.42],[.31,.65],[.39,.82],[.27,.98],
+  [.21,1.15],[.195,2.3],[.22,2.45],[.195,2.6],[.185,3.45],[.29,3.62],[.21,3.78],
+  [.38,4.08],[.48,4.28],[.52,4.38],[0,4.38]
+],40);
+const potGeo=lathe([[0,0],[.2,0],[.38,.22],[.39,.38],[.28,.5],[.14,.6],[.14,.68],[.24,.74],[.19,.77],[0,.74]],32);
+for(const x of[-3.25,3.25])for(const z of[-2.8,.85]){
+  add(pilGeo,brass,x,.15,z,S,true,true);
+  add(hoop(.23,.032,6.283,10,28).rotateX(Math.PI/2),gold,x,1.12,z);
+  add(hoop(.22,.03,6.283,10,28).rotateX(Math.PI/2),gold,x,3.68,z);
+}
+add(box(7.5,.42,4.5),redSilk,0,4.68,-.98,S,true,true);
+add(box(7.85,.14,4.85),gold,0,4.94,-.98);
+for(let i=0;i<4;i++){
+  const tier=add(new T.CylinderGeometry(3.6-i*.8,4.25-i*.8,.52,4).rotateY(.7854),i%2?gold:redSilk,0,5.24+i*.5,-.98);
+  tier.scale.z=.62;
+}
+add(potGeo,gold,0,7.02,-.98);
+
+/* Draped Pleated Silk Curtains */
+function makeCurtain(side){
+  const g=new T.PlaneGeometry(1.15,4.25,14,24);
+  const pos=g.attributes.position;
+  for(let i=0;i<pos.count;i++){
+    const x=pos.getX(i),y=pos.getY(i),v=(y+2.125)/4.25;
+    const gather=Math.exp(-Math.pow((v-.42)*3.8,2));
+    pos.setXYZ(i,x*(1-.62*gather)+side*.26*gather,y,Math.sin(x*19)*.055*(1-.4*gather));
+  }
+  g.computeVertexNormals();return g;
+}
+const cLeft=makeCurtain(-1),cRight=makeCurtain(1);
+const curMat=M(0xffffff,.74,.04,{map:crimsonTex,bumpMap:fabricBump,bumpScale:.012,envMapIntensity:.25,side:T.DoubleSide});
+add(cLeft,curMat,-2.72,2.35,.82,S,true,true);add(cRight,curMat,2.72,2.35,.82,S,true,true);
+add(cLeft,curMat,-2.72,2.35,-2.76);add(cRight,curMat,2.72,2.35,-2.76);
+for(const x of[-3.02,3.02])for(const z of[.84,-2.78])add(hoop(.18,.026,6.283,10,24).rotateX(Math.PI/2),gold,x,1.98,z);
+
+/* Hanging Temple Bell */
+const bellGroup=new T.Group;bellGroup.position.set(0,4.52,.15);S.add(bellGroup);
+add(cyl(.018,.018,.58,10),gold,0,-.29,0,bellGroup);
+add(lathe([[0,-.55],[.06,-.56],[.12,-.68],[.22,-.92],[.28,-1.02],[.24,-1.04],[.16,-.92],[0,-.85]],28),gold,0,0,0,bellGroup);
+add(ball(.044,12,10),brass,0,-1.03,0,bellGroup);
+
+/* Banana Stalks (Bale Kamba) */
+const trunkMat=M(0x3a6424,.64,.02,{envMapIntensity:.25});
+const bLeafGeo=new T.PlaneGeometry(.42,1.35,6,10);
+{const p=bLeafGeo.attributes.position;for(let i=0;i<p.count;i++){const y=p.getY(i)+.675;p.setZ(i,-y*y*.26);p.setX(i,p.getX(i)*Math.sin(Math.min(1,y/1.35)*Math.PI))}bLeafGeo.computeVertexNormals();}
+const bLeafMat=M(0x266626,.54,.02,{side:T.DoubleSide,envMapIntensity:.3});
+for(const sx of[-3.85,3.85]){
+  add(cyl(.11,.15,2.45,16),trunkMat,sx,1.22,1.15,S,true,true);
+  for(let k=0;k<5;k++){const lm=add(bLeafGeo,bLeafMat,sx,2.38,1.15);lm.rotation.set(.45,k*1.257+.3,.1);lm.translateY(.55)}
+}
+
+/* ===== INSTANCED CARVED TEMPLE GOPURAM ===== */
+const o=new T.Object3D;
+const winPts=[],archPts=[],domePts=[];
+for(let i=0;i<6;i++){
+  const w=11.4-i*1.45,y=i*1.62,d=3.2-i*.3;
+  add(box(w,1.38,d),stone,0,y+.69,-13.2);
+  add(box(w+.55,.26,d+.45),trim,0,y+1.49,-13.2);
+  for(let x=-w/2+.65;x<w/2-.45;x+=.94){
+    winPts.push([x,y+.64,-13.2+d/2]);
+    archPts.push([x,y+.92,-13.2+d/2+.02]);
+    domePts.push([x,y+1.72,-13.2+d/2]);
+  }
+}
+const winIM=new T.InstancedMesh(box(.24,.50,.10),glowMat,winPts.length);
+const archIM=new T.InstancedMesh(hoop(.16,.04,Math.PI,8,14),trim,archPts.length);
+const domeIM=new T.InstancedMesh(new T.ConeGeometry(.16,.28,8),trim,domePts.length);
+winPts.forEach(([x,y,z],i)=>{o.position.set(x,y,z);o.rotation.set(0,0,0);o.scale.setScalar(1);o.updateMatrix();winIM.setMatrixAt(i,o.matrix)});
+archPts.forEach(([x,y,z],i)=>{o.position.set(x,y,z);o.updateMatrix();archIM.setMatrixAt(i,o.matrix)});
+domePts.forEach(([x,y,z],i)=>{o.position.set(x,y,z);o.updateMatrix();domeIM.setMatrixAt(i,o.matrix)});
+S.add(winIM,archIM,domeIM);
+for(const x of[-.75,0,.75])add(potGeo,gold,x,9.74,-13.2);
+
+/* ===== LUSH SMOOTH MARIGOLD & JASMINE TORANS (NO MORE GOLF BALLS!) ===== */
+const fg=new T.SphereGeometry(.088,12,10);
+const fa=fg.attributes.position;
+for(let i=0;i<fa.count;i++){const v=new V().fromBufferAttribute(fa,i);v.multiplyScalar(1+.12*Math.sin(v.x*60)*Math.sin(v.y*60));fa.setXYZ(i,v.x,v.y,v.z)}
+fg.computeVertexNormals();
+const flowerMat=M(0xffffff,.76,0,{map:flowerTex,envMapIntensity:.18});
+
+const fl=[];
+/* Overhead scalloped marigold festoons */
+for(let i=0;i<=110;i++){
+  const x=-3.25+i*6.5/110,y=4.44-.74*Math.abs(Math.sin(i/36.66*Math.PI));
+  fl.push([x,y,1.06,i%8<4?0:1,.95+rnd()*.22]);
+}
+/* Delicate vertical floral hangings with green stems & organic jasmine/marigold clusters */
+for(const x of[-3.25,-2.82,2.82,3.25]){
+  const count=Math.abs(x)>3?19:12;
+  const hLen=count*.135;
+  add(cyl(.012,.012,hLen,6),vineMat,x,4.35-hLen/2,1.14);
+  for(let j=0;j<count;j++){
+    const c=j%5===0?0:(j%5===2?1:2);
+    const sc=(c===2?.76:.96)+rnd()*.16;
+    fl.push([x+Math.sin(j*1.7)*.018,4.34-j*.135,1.15+Math.cos(j*1.3)*.016,c,sc]);
+  }
+}
+const fm=new T.InstancedMesh(fg,flowerMat,fl.length);
+const fCols=[0xff7c00,0xffc61a,0xfff3d8];
+fl.forEach(([x,y,z,c,sc],i)=>{
+  o.position.set(x,y,z);o.rotation.set(rnd()*6,rnd()*6,rnd()*6);o.scale.setScalar(sc);
+  o.updateMatrix();fm.setMatrixAt(i,o.matrix);fm.setColorAt(i,new T.Color(fCols[c]));
+});
+fm.frustumCulled=false;S.add(fm);
+
+const leafIM=new T.InstancedMesh(new T.ConeGeometry(.095,.48,8),leafMat,25);
+for(let i=0;i<25;i++){o.position.set(-3.12+i*.26,4.28,1.01);o.rotation.set(Math.PI,0,0);o.scale.set(1,1,.22);o.updateMatrix();leafIM.setMatrixAt(i,o.matrix)}
+S.add(leafIM);
+
+/* ===== KALASH & INSTANCED DIYAS + FLAMES + HALOS ===== */
+for(const x of[-1.85,1.85]){
+  add(potGeo,gold,x,.02,2.65);
+  add(ball(.21,16,12),M(0x69461a,.88),x,.97,2.65).scale.y=1.24;
+  for(let i=0;i<6;i++){const a=i*1.047,l=add(new T.ConeGeometry(.09,.48,8),leafMat,x+Math.cos(a)*.21,.82,2.65+Math.sin(a)*.21);l.rotation.set(Math.sin(a)*.9,0,-Math.cos(a)*.9);l.scale.z=.28}
+}
+const diyaGeo=lathe([[0,0],[.14,0],[.19,.07],[.27,.16],[.22,.165],[.14,.11],[0,.095]],24);
+const samaiGeo=lathe([[0,0],[.46,0],[.42,.11],[.14,.26],[.075,1.18],[.19,1.32],[.075,1.46],[.075,1.92],[.38,2.08],[.32,2.12],[0,2.06]],32);
+const flameGeo=lathe([[0,0],[.044,.02],[.056,.06],[.040,.13],[.014,.2],[0,.24]],12);
+
+const diyaIM=new T.InstancedMesh(diyaGeo,brass,22);
+const flamePos=[];
+let dIdx=0;
+for(let i=0;i<11;i++)for(const x of[-2.75,2.75]){
+  const z=2.4+i*1.38;
+  o.position.set(x,0,z);o.rotation.set(0,0,0);o.scale.setScalar(1);o.updateMatrix();diyaIM.setMatrixAt(dIdx++,o.matrix);
+  flamePos.push([x,.16,z,.92]);
+}
+S.add(diyaIM);
+for(const x of[-4.2,4.2]){
+  add(samaiGeo,gold,x,0,2.05);
+  for(let i=0;i<5;i++)flamePos.push([x+Math.cos(i*1.257)*.31,2.12,2.05+Math.sin(i*1.257)*.31,1.08]);
+}
+const flameIM=new T.InstancedMesh(flameGeo,flameCore,flamePos.length);
+flameIM.frustumCulled=false;S.add(flameIM);
+const haloMat=new T.SpriteMaterial({map:haloTex,transparent:true,opacity:.66,blending:T.AdditiveBlending,depthWrite:false});
+flamePos.forEach(([x,y,z,sc])=>{const sp=new T.Sprite(haloMat);sp.position.set(x,y+.11*sc,z);sp.scale.setScalar(.50*sc);S.add(sp)});
+
+/* ===== CEREMONIAL WAIST-HIGH POOJA THALI & VELVET RING CUSHION ===== */
+const thaliPos=new V(0,.115,1.94);
+const thaliG=new T.Group;thaliG.position.copy(thaliPos);S.add(thaliG);
+add(cyl(.28,.34,.10,24),brass,0,-.04,0,thaliG,false,true);
+add(lathe([
+  [0,0],[.34,0],[.32,.06],[.18,.14],[.09,.28],[.07,.58],[.11,.72],
+  [.075,.86],[.16,1.02],[.44,1.09],[.52,1.14],[.49,1.16],[.42,1.125],[0,1.125]
+],44),brass,0,0,0,thaliG,true,true);
+add(hoop(.505,.014,6.283,12,44).rotateX(Math.PI/2),gold,0,1.148,0,thaliG);
+const cushion=add(ball(.24,28,18),velvet,0,1.145,0,thaliG,false,true);cushion.scale.set(1.15,.22,.9);
+add(hoop(.24,.011,6.283,10,36).rotateX(Math.PI/2),gold,0,1.155,0,thaliG).scale.set(1.12,1,.88);
+for(const [bx,bz,col] of [[-.28,.18,0xc41428],[.28,.18,0xf5b316]]){
+  add(lathe([[0,0],[.055,0],[.075,.055],[.065,.06],[.04,.025],[0,.02]],20),gold,bx,1.125,bz,thaliG);
+  add(ball(.052,14,10),M(col,.92),bx,1.155,bz,thaliG).scale.y=.32;
+}
+const thaliPetIM=new T.InstancedMesh(new T.CircleGeometry(.026,8),M(0xffffff,.75,0,{side:T.DoubleSide,envMapIntensity:.2}),12);
+for(let i=0;i<12;i++){
+  const a=i*.52,rr=.29+rnd()*.14;
+  o.position.set(Math.cos(a)*rr,1.132,Math.sin(a)*rr);o.rotation.set(-Math.PI/2+rnd()*.2,rnd()*6,0);o.scale.setScalar(1);o.updateMatrix();
+  thaliPetIM.setMatrixAt(i,o.matrix);thaliPetIM.setColorAt(i,new T.Color(i%2?0xd81b4a:0xff9800));
+}
+thaliG.add(thaliPetIM);
+
+/* ===== JEWELER-GRADE ENGAGEMENT RINGS & DIAMOND SPARKLE ===== */
+const diamondMat=M(0xffffff,.04,.22,{emissive:0xc6dcff,emissiveIntensity:.65,flatShading:true,envMapIntensity:2.2});
+function makeBrilliantDiamond(r){
+  const g=new T.Group;
+  add(new T.CylinderGeometry(r*.58,r,r*.38,10),diamondMat,0,0,r*.2,g).rotation.x=Math.PI/2;
+  add(new T.ConeGeometry(r,r*.92,10),diamondMat,0,0,-r*.45,g).rotation.x=-Math.PI/2;
+  return g;
+}
+function makeEngagementRing(isBrideRing){
+  const R0=.020,tube=isBrideRing?.0042:.0050,G=new T.Group;
+  add(hoop(R0,tube,6.283,18,44).rotateX(Math.PI/2),goldPure,0,0,0,G);
+  if(isBrideRing){
+    const basket=new T.Group;basket.position.set(0,0,R0+.0055);G.add(basket);
+    add(hoop(.0068,.0016,6.283,10,20),goldPure,0,0,-.002,basket);
+    for(let i=0;i<6;i++){
+      const a=i*Math.PI/3;
+      add(cyl(.0011,.0015,.011,8),goldPure,Math.cos(a)*.0072,Math.sin(a)*.0072,.0025,basket).rotation.x=Math.PI/2;
+    }
+    const dia=makeBrilliantDiamond(.0092);dia.position.z=.0065;basket.add(dia);
+    for(const s of[-1,1])for(const k of[1,2]){
+      const ang=s*k*.24;
+      add(new T.OctahedronGeometry(.0027),diamondMat,Math.sin(ang)*(R0+tube*.9),0,Math.cos(ang)*(R0+tube*.9),G);
+    }
+  }else{
+    add(hoop(R0+.0006,.0024,6.283,12,40).rotateX(Math.PI/2),brass,0,0,0,G);
+    add(box(.013,.0075,.0055),goldPure,0,0,R0+.0022,G);
+    const dia=makeBrilliantDiamond(.0052);dia.position.set(0,0,R0+.0052);G.add(dia);
+  }
+  const spark=new T.Sprite(new T.SpriteMaterial({map:sparkleTex,color:0xfff6d2,transparent:true,opacity:0,blending:T.AdditiveBlending,depthWrite:false,depthTest:false}));
+  spark.position.set(0,0,R0+.014);spark.scale.setScalar(.075);G.add(spark);
+  G.spark=spark;S.add(G);return G;
+}
+const rg1=makeEngagementRing(true),rg2=makeEngagementRing(false);
+
+/* ===== INDIAN ANIME CHARACTER MODELS (SCULPTED ANIME HEAD + LAYERED HAIR + FIXED SKINNED ARMS) ===== */
+const hairMat=M(0x160b0a,.46,.06,{envMapIntensity:.45});
+const nailBride=M(0xe67c88,.24,.04,{envMapIntensity:.5});
+const nailGroom=M(0xdba690,.36,0,{envMapIntensity:.35});
+const mehendiMat=M(0x7e151e,.8,0,{envMapIntensity:.15});
+const pearlMat=M(0xf8efe2,.24,.08,{envMapIntensity:.65});
+
+/* Sculpted Anime Head: wider upper cranium, soft cheeks, crisp delicate V-tapered anime chin! */
+function makeAnimeHeadGeo(R0){
+  const g=new T.SphereGeometry(R0,36,28,-Math.PI/2,Math.PI*2);
+  const p=g.attributes.position;
+  for(let i=0;i<p.count;i++){
+    let x=p.getX(i),y=p.getY(i),z=p.getZ(i);
+    const ny=y/R0,nz=z/R0;
+    let sx=.92,sy=1.06,sz=.95;
+    if(ny<0){
+      const jaw=Math.min(1,-ny);
+      sx*=(1-.28*jaw*jaw);          /* graceful V-tapered anime jaw/chin */
+      sz*=(1-.12*jaw*jaw);
+      if(nz>0&&ny<-.42)z+=R0*.04*(1-Math.min(1,Math.abs(x/R0)*1.8));
+    }
+    if(ny>-.2&&ny<.15&&nz>.15)sx*=1.03; /* soft anime cheeks */
+    p.setXYZ(i,x*sx,y*sy,z*sz);
+  }
+  g.computeVertexNormals();return g;
+}
+const animeHeadGeo=makeAnimeHeadGeo(.225);
+
+/* Sculpted Tapered Anime Hair Lock helper */
+function makeHairLock(pts,rad){
+  const curve=new T.CatmullRomCurve3(pts.map(a=>new V(...a)));
+  const g=new T.TubeGeometry(curve,16,rad,8,false);
+  const p=g.attributes.position;
+  for(let i=0;i<p.count;i++){
+    const ring=Math.floor(i/9)/16; /* 0 root -> 1 tapered tip */
+    const c=curve.getPoint(Math.min(1,ring));
+    const taper=1-.85*Math.pow(ring,1.5);
+    p.setXYZ(i,c.x+(p.getX(i)-c.x)*taper,c.y+(p.getY(i)-c.y)*taper,c.z+(p.getZ(i)-c.z)*taper);
+  }
+  g.computeVertexNormals();return g;
+}
+
+function makePleatedSkirtGeo(pts,pleatAmp,pleatFreq){
+  const g=lathe(pts,48);
+  const p=g.attributes.position;
+  for(let i=0;i<p.count;i++){
+    const x=p.getX(i),y=p.getY(i),z=p.getZ(i);
+    const ang=Math.atan2(x,z),rad=Math.hypot(x,z);
+    if(rad>.05){
+      const w=Math.max(0,1-(y-.08)/1.15);
+      const frontBoost=Math.exp(-ang*ang*2.2)*1.6+.55;
+      const dr=Math.sin(ang*pleatFreq)*pleatAmp*w*frontBoost;
+      const s=(rad+dr)/rad;
+      p.setXYZ(i,x*s,y,z*s);
+    }
+  }
+  g.computeVertexNormals();return g;
+}
+
+function limb(len,a,b,m,p){add(cyl(a,b,len,18),m,0,-len/2,0,p,true,true);add(ball(b,14,10),m,0,-len,0,p,false,true)}
+
+function person(bride){
+  const G=new T.Group,Torso=new T.Group,H=new T.Group;
+  const topMat=bride?redSilk:ivorySilk,lowMat=bride?greenSilk:ivorySilk;
+  const tone=bride?0xd6966e:0xc2805a;
+  const sk=M(tone,.78,0,{envMapIntensity:.16});
+  const faceOpen=makeAnimeFaceTex(bride,false);
+  const faceBlink=makeAnimeFaceTex(bride,true);
+  const headMat=M(0xffffff,.72,0,{map:faceOpen,envMapIntensity:.24});
+
+  S.add(G);Torso.position.y=1.18;G.add(Torso);
+
+  /* === INDIAN ANIME HEAD & LAYERED SCULPTED HAIR === */
+  H.position.y=1.14;H.scale.setScalar(1.06);Torso.add(H);
+  add(animeHeadGeo,headMat,0,0,0,H,true,true);
+
+  /* Tiny Delicate Sculpted Anime Nose (subtle bridge, never a thick cylinder) */
+  const nose=add(new T.ConeGeometry(.014,.032,6),sk,0,-.016,.212,H);
+  nose.rotation.x=1.22;nose.scale.set(.75,1,.65);
+
+  /* Sculpted Anime Ears */
+  for(const sx of[-1,1]){
+    const ear=add(ball(.038,12,10),sk,sx*.202,-.012,-.01,H);
+    ear.scale.set(.48,1.18,.68);
+  }
+
+  /* Full Hair Crown Shell */
+  const crown=add(new T.SphereGeometry(.238,30,18,0,6.2832,0,1.62).rotateX(-.58),hairMat,0,.015,-.012,H,true,true);
+  crown.scale.set(.94,1.06,.97);
+
+  if(bride){
+    /* Sleek Center-Parted Indian Anime Side-Swept Hair (frames temples & cheeks cleanly, NEVER blocks eyes!) */
+    for(const s of[-1,1]){
+      add(makeHairLock([[s*.03,.21,.11],[s*.14,.16,.14],[s*.20,.05,.09],[s*.20,-.11,.04]],.026),hairMat,0,0,0,H);
+      add(makeHairLock([[s*.08,.20,.06],[s*.18,.11,.07],[s*.21,-.05,.01],[s*.18,-.19,-.05]],.024),hairMat,0,0,0,H);
+      add(makeHairLock([[s*.17,.06,.10],[s*.20,-.04,.08],[s*.17,-.14,.04]],.014),hairMat,0,0,0,H);
+    }
+    /* Lush Low Bridal Bun + Woven White Jasmine Gajra + Crimson Rose Accent */
+    add(ball(.132,20,14),hairMat,0,-.045,-.215,H,true,true);
+    add(hoop(.135,.028,6.283,10,28),pearlMat,0,-.045,-.232,H);
+    add(ball(.034,12,10),M(0xc8142e,.55),0,-.13,-.245,H);
+
+    /* Delicate Gold Maang Tikka along Center Hair Part */
+    add(cyl(.0035,.0035,.15,8),goldPure,0,.185,.085,H).rotation.x=1.08;
+    add(ball(.017,12,10),goldPure,0,.135,.202,H).scale.set(.9,1.25,.48);
+    add(ball(.008,10,8),M(0xc40e24,.28,.2),0,.135,.210,H);
+
+    /* Traditional Gold Jhumka Bell Earrings with Pearl Fringe */
+    for(const sx of[-.205,.205]){
+      const jh=new T.Group;jh.position.set(sx,-.055,-.01);H.add(jh);
+      add(ball(.016,10,8),goldPure,0,0,0,jh);
+      add(lathe([[0,-.012],[.014,-.018],[.034,-.070],[.040,-.080],[0,-.075]],16),goldPure,0,0,0,jh);
+      add(hoop(.036,.006,6.283,8,18).rotateX(Math.PI/2),pearlMat,0,-.082,0,jh);
+    }
+  }else{
+    /* Groom's Clean Anime Temple Sweeps & Sideburns neatly under Mysore Peta (eyes 100% clear!) */
+    for(const s of[-1,1]){
+      add(makeHairLock([[s*.07,.16,.16],[s*.14,.13,.15],[s*.18,.08,.11]],.018),hairMat,0,0,0,H);
+      add(makeHairLock([[s*.16,.08,.10],[s*.20,-.01,.05],[s*.19,-.09,.00]],.020),hairMat,0,0,0,H);
+    }
+    /* Royal Karnataka Mysore Peta Silk Turban with Layered Gold Zari Bands & Kalgi */
+    const petaMat=M(0xc83416,.62,.06,{bumpMap:fabricBump,bumpScale:.012,envMapIntensity:.28});
+    const peta=add(new T.SphereGeometry(.258,28,18,0,6.283,0,1.24).rotateX(-.28),petaMat,0,.055,-.01,H,true,true);
+    peta.scale.set(.95,1.06,1.02);
+    add(hoop(.236,.024,6.283,10,32).rotateX(1.36),gold,0,.112,.015,H).scale.set(.94,1.02,1);
+    add(hoop(.226,.020,6.283,10,32).rotateX(1.08),gold,0,.162,.025,H).scale.set(.92,1.0,1);
+    /* Jeweled Kalgi Brooch & Feather Crest */
+    add(ball(.030,12,10),goldPure,0,.205,.215,H).scale.set(.88,1.25,.52);
+    add(ball(.015,10,8),M(0xc41028,.22,.25),0,.205,.230,H);
+    add(new T.ConeGeometry(.038,.15,12),goldPure,0,.325,.14,H).rotation.x=-.22;
+  }
+
+  /* === SLENDER GRACEFUL ANIME NECK, TORSO & TRADITIONAL GARMENTS === */
+  add(cyl(.066,.078,.22,18),sk,0,.91,0,Torso);
+  add(lathe([[0,0],[.235,0],[.205,.22],[.258,.52],[.280,.68],[.240,.80],[.098,.88],[0,.89]],36),topMat,0,0,0,Torso,true,true).scale.z=.68;
+
+  const band=(r,y,z,m=goldPure,t=.018)=>add(hoop(r,t,6.283,10,36).rotateX(Math.PI/2),m,0,y,0,Torso).scale.z=z;
+  if(bride){
+    band(.102,.855,.80,goldPure,.017);
+    const haram=new T.CatmullRomCurve3([new V(-.10,.85,.02),new V(-.118,.70,.14),new V(-.065,.54,.198),new V(0,.48,.212),new V(.065,.54,.198),new V(.118,.70,.14),new V(.10,.85,.02)]);
+    add(new T.TubeGeometry(haram,32,.013,8),goldPure,0,0,0,Torso);
+    add(ball(.032,14,10),goldPure,0,.47,.215,Torso).scale.set(1,1.15,.42);
+    add(ball(.015,10,8),M(0xb80e24,.28,.2),0,.47,.228,Torso);
+    band(.238,.02,.74,goldPure,.020);
+  }else{
+    band(.096,.87,.80,gold,.015);
+    add(box(.042,.42,.016),gold,0,.64,.192,Torso);
+    band(.240,.02,.74,gold,.017);
+  }
+
+  const skirtGeo=makePleatedSkirtGeo(
+    bride?[[0,.05],[.51,.05],[.44,.42],[.33,.88],[.245,1.20],[0,1.20]]:[[.33,.66],[.28,.92],[.245,1.20],[0,1.20]],
+    bride?.022:.014,bride?16:12
+  );
+  add(skirtGeo,lowMat,0,0,0,G,true,true).scale.z=.80;
+  add(hoop(bride?.51:.33,.02,6.283,10,40).rotateX(Math.PI/2),gold,0,bride?.07:.67,0,G).scale.z=.80;
+
+  const sm=bride?-1:1;
+  const sashCurve=new T.CatmullRomCurve3([[-.22,.06,.11],[-.10,.28,.178],[.07,.52,.204],[.18,.72,.16],[.22,.82,0],[.16,.70,-.17],[.08,.38,-.18]].map(a=>new V(a[0]*sm,a[1],a[2])));
+  add(new T.TubeGeometry(sashCurve,36,.042,10),bride?greenSilk:redSilk,0,0,0,Torso,true,true);
+  add(new T.TubeGeometry(sashCurve,36,.011,8),gold,0,.018,.018,Torso);
+
+  /* Jointed Legs */
+  const legs=[-1,1].map(d=>{
+    const a=new T.Group,k=new T.Group;a.position.set(d*.115,1.18,0);G.add(a);k.position.y=-.56;a.add(k);
+    limb(.56,.112,.088,lowMat,a);limb(.54,.084,.055,bride?sk:ivorySilk,k);
+    add(ball(.074,16,12),bride?gold:redSilk,0,-.56,.062,k).scale.set(.86,.52,1.72);
+    if(bride)add(hoop(.063,.0085,6.283,8,20).rotateX(Math.PI/2),goldPure,0,-.50,0,k);
+    return{a,k,d};
+  });
+
+  /* === FIXED SKINNED ARMS (Float32BufferAttribute + Proper World Bind Matrix!) + ARTICULATED HANDS === */
+  const arms=[-1,1].map(d=>{
+    const s=new T.Bone,e=new T.Bone,w=new T.Bone,h=new T.Group;
+    const L1=.45,L2=.43;e.position.y=-L1;w.position.y=-L2;s.add(e);e.add(w);w.add(h);
+
+    const geo=new T.CylinderGeometry(.082,.042,L1+L2,20,24,true);
+    geo.translate(0,-(L1+L2)/2,0);
+    const q=geo.attributes.position,si=[],sw=[],col=[];
+    const sleeveEnd=bride?.30:.73;
+    const sleeveCol=new T.Color(bride?0x861128:0xe6d6b5);
+    const skinCol=new T.Color(tone);
+    for(let i=0;i<q.count;i++){
+      const y=-q.getY(i),b=part(y,.33,.50),c=y<sleeveEnd?sleeveCol:skinCol;
+      si.push(0,1,0,0);sw.push(1-b,b,0,0);col.push(c.r,c.g,c.b);
+    }
+    geo.setAttribute('skinIndex',new T.Uint16BufferAttribute(si,4));
+    geo.setAttribute('skinWeight',new T.Float32BufferAttribute(sw,4));
+    /* CRITICAL FIX: Float32BufferAttribute (not Uint16!) so RGB colors render brightly & accurately! */
+    geo.setAttribute('color',new T.Float32BufferAttribute(col,3));
+
+    const armMat=M(0xffffff,.78,0,{skinning:true,vertexColors:true,envMapIntensity:.16,side:T.DoubleSide});
+    const armMesh=new T.SkinnedMesh(geo,armMat);
+    armMesh.position.set(d*.255,.65,0);
+    armMesh.add(s);Torso.add(armMesh);
+    /* CRITICAL FIX: Sync world matrices BEFORE bind() so elbow boneInverse is 100% mathematically exact! */
+    G.updateMatrixWorld(true);
+    armMesh.bind(new T.Skeleton([s,e,w]));
+    armMesh.castShadow=true;armMesh.receiveShadow=true;armMesh.frustumCulled=false;
+
+    add(ball(.088,16,12),topMat,0,0,0,s);
+    if(bride){
+      add(hoop(.070,.011,6.283,10,24).rotateX(Math.PI/2),goldPure,0,-.295,0,s);
+      [goldPure,M(0x107a48,.28,.35,{envMapIntensity:.8}),goldPure,M(0xb8122c,.28,.35,{envMapIntensity:.8}),goldPure]
+        .forEach((bm,bi)=>add(hoop(.052,.007,6.283,10,24).rotateX(Math.PI/2),bm,0,-.295-bi*.017,0,e));
+    }else{
+      add(hoop(.050,.0085,6.283,10,24).rotateX(Math.PI/2),gold,0,-.32,0,e);
+    }
+
+    /* Sculpted High-Detail Palm & 5 Articulated 3-Phalanx Fingers */
+    add(ball(.039,14,10),sk,0,-.006,0,h).scale.set(1.05,.65,.72);
+    add(ball(.051,18,14),sk,0,-.052,0,h,true,true).scale.set(1.02,1.16,.44);
+    add(ball(.027,12,10),sk,-d*.030,-.042,-.008,h).scale.set(.85,1.25,.75);
+    if(bride){
+      add(new T.CircleGeometry(.016,16),mehendiMat,0,-.052,.0235,h);
+      add(hoop(.021,.0028,6.283,6,18),mehendiMat,0,-.052,.0232,h);
+    }
+
+    const fSpecs=[
+      {x:-d*.034,y:-.096,z:0, l1:.038,l2:.028,l3:.022,r:.0115},
+      {x:-d*.011,y:-.101,z:0, l1:.042,l2:.032,l3:.024,r:.0120},
+      {x: d*.012,y:-.097,z:0, l1:.040,l2:.030,l3:.022,r:.0116},
+      {x: d*.034,y:-.090,z:-.002,l1:.031,l2:.023,l3:.018,r:.0098},
+      {x:-d*.044,y:-.044,z:-.014,l1:.038,l2:.030,l3:.024,r:.0132,thumb:true}
+    ];
+    const nailM=bride?nailBride:nailGroom,fGroups=[];
+    let ringBase=null,ringTip=null;
+
+    fSpecs.forEach((fs,j)=>{
+      const a=new T.Group,b=new T.Group,c=new T.Group;
+      a.position.set(fs.x,fs.y,fs.z);
+      if(fs.thumb)a.rotation.set(.18,d*.45,-d*.62);
+      b.position.y=-fs.l1;c.position.y=-fs.l2;a.add(b);b.add(c);h.add(a);
+
+      add(ball(fs.r*1.04,10,8),sk,0,0,0,a);
+      add(cyl(fs.r,fs.r*.90,fs.l1,12),sk,0,-fs.l1/2,0,a);
+      add(ball(fs.r*.92,10,8),sk,0,0,0,b);
+      add(cyl(fs.r*.89,fs.r*.80,fs.l2,12),sk,0,-fs.l2/2,0,b);
+      add(ball(fs.r*.80,10,8),sk,0,0,0,c);
+      add(cyl(fs.r*.78,fs.r*.62,fs.l3,12),sk,0,-fs.l3/2,0,c);
+      add(ball(fs.r*.62,10,8),sk,0,-fs.l3,0,c);
+      add(ball(fs.r*.56,10,8),nailM,0,-fs.l3*.65,fs.r*.46,c).scale.set(.95,1.25,.32);
+
+      if(j===2){
+        ringBase=new T.Object3D;ringBase.position.set(0,-fs.l1*.54,0);a.add(ringBase);
+        ringTip=new T.Object3D;ringTip.position.set(0,-fs.l3-.012,0);c.add(ringTip);
+      }
+      fGroups.push({a,b,c,thumb:!!fs.thumb});
+    });
+
+    const tip=new T.Object3D;tip.position.set(0,-.11,-.02);h.add(tip);
+    const pinch=new T.Object3D;pinch.position.set(-d*.0316,-.096,-.0825);h.add(pinch);
+    return{s,e,w,h,mesh:armMesh,tip,pinch,ringBase,ringTip,d,L1,L2,fGroups};
+  });
+
+  return Object.assign(G,{torso:Torso,head:H,headMat,faceOpen,faceBlink,isBlink:false,arms,legs});
+}
+
+/* ===== PHYSICALLY PROPORTIONED JAIMALA GARLAND WITH EXACT LEFT/RIGHT HAND GRIP ANCHORS ===== */
+function mala(c1,c2,accent){
+  const G=new T.Group;
+  /* Realistic neck-to-chest U-drape loop (width ~0.31m, length ~0.55m — never a giant donut!) */
+  const path=new T.CatmullRomCurve3([
+    [0,.22,-.14],[.14,.17,-.02],[.15,0,.11],[.11,-.16,.16],
+    [0,-.24,.17],[-.11,-.16,.16],[-.15,0,.11],[-.14,.17,-.02]
+  ].map(a=>new V(...a)),true);
+
+  const count=58;
+  const m=new T.InstancedMesh(fg,flowerMat,count);
+  for(let i=0;i<count;i++){
+    const u=i/count;
+    path.getPointAt(u,o.position);
+    /* Slightly fuller at bottom chest pendant, sleeker around back of neck */
+    const sc=.46+.16*Math.sin(u*Math.PI);
+    o.scale.setScalar(sc);
+    o.rotation.set(i*1.3,i*2.1,i*.7);
+    o.updateMatrix();
+    m.setMatrixAt(i,o.matrix);
+    const col=(i%9===0)?accent:(i%9<6?c1:c2);
+    m.setColorAt(i,new T.Color(col));
+  }
+  o.scale.setScalar(1);m.castShadow=true;m.frustumCulled=false;G.add(m);
+
+  /* Exact Left & Right Hand Grip Anchors attached directly to the Garland! */
+  const gripR=new T.Object3D;gripR.position.set(-.14,-.18,.18);G.add(gripR);
+  const gripL=new T.Object3D;gripL.position.set( .14,-.18,.18);G.add(gripL);
+  G.gripR=gripR;G.gripL=gripL;
+  S.add(G);return G;
+}
+
+const He=person(false),She=person(true);
+const g1=mala(0xfff4dc,0xffc21a,0xd81b4a); /* Kaveri's jasmine-marigold-rose jaimala for Maruti */
+const g2=mala(0xff8400,0xfff4dc,0xd81b4a); /* Maruti's saffron-jasmine-rose jaimala for Kaveri */
+
+/* ===== ZERO-ALLOCATION 2-BONE ARM IK & EXACT HAND ORIENTATION ===== */
+const DOWN=new V(0,-1,0);
+const _v1=new V,_v2=new V,_v3=new V,_v4=new V,_v5=new V,_v6=new V,_v7=new V,_v8=new V,_v9=new V,_v10=new V,_v11=new V,_v12=new V,_v13=new V,_vHead=new V,_vFwd=new V,_vRg=new V,_vFa=new V,_vBack=new V;
+const _q1=new Q,_q2=new Q,_q3=new Q,_qR=new Q,_qG=new Q,_qHold=new Q,_qOver=new Q,_qNeck=new Q,_qRecvYaw=new Q,_m4=new M4,_eul=new T.Euler;
+const thaliRg1=new V(-.08,1.30,1.94),thaliRg2=new V(.08,1.30,1.94);
+const thaliQ1=new Q().setFromEuler(new T.Euler(.42,.35,.15));
+const thaliQ2=new Q().setFromEuler(new T.Euler(.42,-.35,-.15));
+const camOut=[0,0,0,0,0,0,0,0];
+
+function solveArmIK(person,arm,targetWorldPos,poleLocal,blend){
+  if(blend<=.001)return;
+  const rel=person.torso.worldToLocal(_v1.copy(targetWorldPos)).sub(arm.mesh.position);
+  const L1=arm.L1,L2=arm.L2;
+  const d=Math.min(Math.max(rel.length(),.10),L1+L2-.004);
+  const u=_v2.copy(rel).normalize();
+  const p=_v3.copy(poleLocal).addScaledVector(u,-poleLocal.dot(u));
+  if(p.lengthSq()<1e-5)p.set(arm.d,-.4,-.8);
+  p.normalize();
+  const cosA=Math.min(1,Math.max(-1,(L1*L1+d*d-L2*L2)/(2*L1*d)));
+  const sinA=Math.sqrt(Math.max(0,1-cosA*cosA));
+  const dir1=_v4.copy(u).multiplyScalar(cosA).addScaledVector(p,sinA).normalize();
+  const dir2=_v5.copy(rel).addScaledVector(dir1,-L1).normalize();
+  _q1.setFromUnitVectors(DOWN,dir1);
+  const dir2Loc=_v6.copy(dir2).applyQuaternion(_q2.copy(_q1).invert());
+  _q2.setFromUnitVectors(DOWN,dir2Loc);
+  arm.s.quaternion.slerp(_q1,blend);
+  arm.e.quaternion.slerp(_q2,blend);
+}
+
+/* Returns actual world forearm unit vector (elbow -> wrist) so wrists NEVER twist or snap! */
+function getForearmDirW(arm,outV){
+  arm.e.getWorldPosition(_v1);
+  arm.w.getWorldPosition(_v2);
+  return outV.copy(_v2).sub(_v1).normalize();
+}
+
+function buildHandWorldQuat(fingerDirW,backHintW,outQ){
+  const Y=_v1.copy(fingerDirW).negate().normalize();
+  const X=_v2.crossVectors(Y,backHintW).normalize();
+  const Z=_v3.crossVectors(X,Y).normalize();
+  _m4.makeBasis(X,Y,Z);
+  return outQ.setFromRotationMatrix(_m4);
+}
+function orientHandWorld(arm,fingerDirW,backHintW,blend){
+  if(blend<=.001)return;
+  buildHandWorldQuat(fingerDirW,backHintW,_q1);
+  arm.w.getWorldQuaternion(_q2);
+  _q3.copy(_q2).invert().multiply(_q1);
+  arm.h.quaternion.slerp(_q3,blend);
+}
+function pinchToWristOffset(arm,fingerDirW,backHintW,outV){
+  buildHandWorldQuat(fingerDirW,backHintW,_q1);
+  return outV.copy(arm.pinch.position).applyQuaternion(_q1).negate();
+}
+
+function setHandPose(arm,curl,ringExtend,pinchAmt){
+  const fgArr=arm.fGroups;
+  for(let j=0;j<5;j++){
+    const f=fgArr[j];
+    if(f.thumb){
+      const tp=pinchAmt;
+      f.a.rotation.set(
+        .18*(1-tp)+.76*tp+curl*.14*(1-tp),
+        arm.d*(.45*(1-tp)+.15*tp),
+        -arm.d*(.62*(1-tp)-.18*tp)
+      );
+      f.b.rotation.x=.12*(1-tp)+.24*tp+curl*.18*(1-tp);
+      f.c.rotation.x=.10*(1-tp)+.18*tp+curl*.14*(1-tp);
+    }else if(j===0&&pinchAmt>.01){
+      const c=curl*(1-pinchAmt);
+      f.a.rotation.x=c*.9+.84*pinchAmt;
+      f.b.rotation.x=c*1.05+.76*pinchAmt;
+      f.c.rotation.x=c*.75+.48*pinchAmt;
+    }else if(j===2&&ringExtend>.01){
+      const c=curl*(1-ringExtend)+.04;
+      f.a.rotation.x=c-.04*ringExtend;f.b.rotation.x=c;f.c.rotation.x=c*.8;
+    }else{
+      const spread=(j===3?1.10:j===2?1.02:j===1?.96:.90);
+      const c=curl*spread+(ringExtend>.01?.16*ringExtend:0)+(pinchAmt>.01?.36*pinchAmt:0);
+      f.a.rotation.x=c;f.b.rotation.x=c*1.05;f.c.rotation.x=c*.74;
+    }
+  }
+}
+
+/* Natural Forward-Up Garland Offering Trajectory + Downward-Elbow IK (ZERO face-crossing or chicken-wing!) */
+function updateGarlandAndHands(gar,giver,recv,k,p,t){
+  gar.visible=p>.09;
+  if(!gar.visible)return;
+
+  _eul.set(0,recv.rotation.y,0);
+  _qRecvYaw.setFromEuler(_eul);
+  _vFwd.set(0,0,1).applyQuaternion(_qRecvYaw);
+
+  _vHead.set(0,1.14,0);
+  recv.torso.localToWorld(_vHead);
+
+  /* 1) Held cleanly at waist/chest level 42cm IN FRONT of giver (far below & away from giver's face!) */
+  _v7.set(0,.28,.42);giver.torso.localToWorld(_v7);
+  _eul.set(.12,0,Math.sin(t*2.2)*.022);
+  _qHold.copy(_qRecvYaw).multiply(_q1.setFromEuler(_eul));
+
+  /* 2) Apex directly ABOVE receiver's bowed crown (Rx=-0.74 lifts far edge high over crown while keeping near grips comfortable!) */
+  _v8.copy(_vHead).addScaledVector(_vFwd,-.02);
+  _v8.y+=.325;
+  _eul.set(-.74,0,0);
+  _qOver.copy(_qRecvYaw).multiply(_q1.setFromEuler(_eul));
+
+  /* 3) Seated around receiver's neck & chest (centered loop origin at torso y=+0.64) */
+  _v9.set(0,.64,.02);recv.torso.localToWorld(_v9);
+  recv.torso.getWorldQuaternion(_qNeck);
+
+  const tY=smoother(k,0,.34);
+  const tXZ=smoother(k,0,.48);
+  const tDropY=smoother(k,.50,.86);
+  const tDropXZ=smoother(k,.68,.88);
+  const tTilt=smoother(k,.08,.42);
+  const tSeat=smoother(k,.72,.90);
+
+  const gx=_v7.x+(_v8.x-_v7.x)*tXZ;
+  const gz=_v7.z+(_v8.z-_v7.z)*tXZ;
+  const gy=_v7.y+(_v8.y-_v7.y)*tY+Math.sin(tY*Math.PI)*.055;
+  gar.position.set(
+    gx+(_v9.x-gx)*tDropXZ,
+    gy+(_v9.y-gy)*tDropY,
+    gz+(_v9.z-gz)*tDropXZ
+  );
+  _qG.copy(_qHold).slerp(_qOver,tTilt).slerp(_qNeck,tSeat);
+  gar.quaternion.copy(_qG);
+
+  const widen=smoother(k,.12,.36)*(1-smoother(k,.76,.92));
+  gar.scale.set(1+.90*widen,1,1+.36*widen);
+  gar.updateMatrixWorld(true);
+
+  const gripBlend=1-smoother(k,.62,.82);
+  if(gripBlend>.005){
+    gar.gripR.getWorldPosition(_v10);
+    gar.gripL.getWorldPosition(_v11);
+    const aR=giver.arms[0],aL=giver.arms[1];
+    aR.mesh.getWorldPosition(_v12);
+    const dRR=_v12.distanceToSquared(_v10),dRL=_v12.distanceToSquared(_v11);
+    const targetR=dRR<=dRL?_v10:_v11;
+    const targetL=dRR<=dRL?_v11:_v10;
+
+    aR.mesh.getWorldPosition(_v12);_v13.copy(targetR).sub(_v12).normalize();targetR.addScaledVector(_v13,-.08);
+    aL.mesh.getWorldPosition(_v12);_v13.copy(targetL).sub(_v12).normalize();targetL.addScaledVector(_v13,-.08);
+
+    /* Wider outward-downward elbow pole keeps forearms cleanly OUTSIDE both faces! */
+    solveArmIK(giver,aR,targetR,_v13.set(-.36,-.92,.15),gripBlend);
+    solveArmIK(giver,aL,targetL,_v13.set( .36,-.92,.15),gripBlend);
+    giver.updateMatrixWorld(true);
+
+    const fwdX=Math.sin(giver.rotation.y),fwdZ=Math.cos(giver.rotation.y);
+    getForearmDirW(aR,_vFa);orientHandWorld(aR,_vFa,_v13.set(-fwdZ,.45,fwdX),gripBlend);
+    getForearmDirW(aL,_vFa);orientHandWorld(aL,_vFa,_v13.set( fwdZ,.45,-fwdX),gripBlend);
+    setHandPose(aR,.68*gripBlend+.16,0,0);
+    setHandPose(aL,.68*gripBlend+.16,0,0);
+  }
+}
+
+const actors=[[He,-1],[She,1]];
+
+function act(p,t){
+  const walk=1-smoother(p,.10,.27);
+  const walkAmp=Math.min(1,walk*7,(1-walk)*7);
+  const k1=smoother(p,.29,.41);
+  const k2=smoother(p,.43,.55);
+  const turnA=smoother(p,.555,.585)*(1-smoother(p,.692,.712));
+  const turnB=smoother(p,.702,.730)*(1-smoother(p,.848,.868));
+  const beatA=smoother(p,.565,.592)*(1-smoother(p,.688,.705));
+  const beatB=smoother(p,.720,.748)*(1-smoother(p,.844,.862));
+  const ringAll=smoother(p,.555,.590)*(1-smoother(p,.850,.875));
+  const namaste=smoother(p,.870,.915);
+
+  const breath=Math.sin(t*1.85);
+  bellGroup.rotation.z=Math.sin(t*1.15)*.05;
+
+  /* === 1. SPACIOUS ANTI-COLLISION STANCE (MIN BODY SEP >= 0.84m AT ALL TIMES!) === */
+  for(let ai=0;ai<2;ai++){
+    const P=actors[ai][0],d=actors[ai][1];
+    const kGar=ai===0?k2:k1;
+    const kRecv=ai===0?k1:k2;
+    const ph=-walk*15.5;
+
+    const garStepIn=Math.sin(Math.PI*smoother(kGar,.04,.94))*.08;
+    const bowEnv=Math.sin(Math.PI*smoother(kRecv,.06,.90));
+    const ringShiftX=d<0?(.04*turnA):(-.06*turnB);
+    const ringShiftZ=d<0?(.04*turnA):(.07*turnB);
+    const stanceX=d*(.50+3.95*walk)-d*garStepIn+ringShiftX;
+    const stanceZ=1.66+ringShiftZ;
+    P.position.set(stanceX,walkAmp*Math.abs(Math.sin(ph))*.036-.11*bowEnv,stanceZ);
+
+    const baseYaw=-d*(1.44+.18*walkAmp);
+    const turnForRing=d<0?(-.36*turnA+.06*turnB):(.62*turnB-.06*turnA);
+    P.rotation.y=baseYaw+turnForRing+d*.88*namaste;
+    P.visible=p>.09;
+
+    const leanGive=Math.sin(Math.PI*kGar)*.05;
+    const bowRecv=bowEnv*.18;
+    P.torso.position.y=1.18+breath*.007;
+    P.torso.rotation.set(
+      leanGive+bowRecv+.05*(turnA+turnB)+.11*namaste+breath*.008,
+      Math.sin(ph)*.07*walkAmp,
+      -d*.028*walkAmp*Math.cos(ph)
+    );
+
+    const headBow=Math.sin(Math.PI*smoother(kRecv,.12,.86))*.28;
+    const headPitch=headBow+.22*ringAll+.12*namaste+Math.sin(t*1.2+d)*.014;
+    const headYaw=d*(.24*(1-walkAmp)*(1-ringAll)*(1-namaste))+(d*-.22*namaste);
+    P.head.rotation.set(headPitch,headYaw,-d*.04*(1-walkAmp)+Math.sin(t*.9+d)*.016);
+
+    const cyc=(t+(d>0?1.65:0))%4.2;
+    const shouldBlink=cyc<.13;
+    if(shouldBlink!==P.isBlink){
+      P.isBlink=shouldBlink;
+      P.headMat.map=shouldBlink?P.faceBlink:P.faceOpen;
+    }
+
+    for(let li=0;li<2;li++){
+      const l=P.legs[li],f=ph+(l.d>0?Math.PI:0);
+      l.a.rotation.x=Math.sin(f)*.36*walkAmp-.34*bowEnv;
+      l.k.rotation.x=Math.max(0,-Math.cos(f))*.68*walkAmp+.68*bowEnv;
+    }
+
+    for(let ri=0;ri<2;ri++){
+      const A=P.arms[ri];
+      const swing=Math.sin(ph+(A.d>0?0:Math.PI))*.18*walkAmp;
+      A.s.rotation.set(-.08+swing,0,A.d*.09);
+      A.e.rotation.set(-.22,0,-A.d*.06);
+      A.h.rotation.set(0,0,0);
+      setHandPose(A,.20,0,0);
+    }
+  }
+
+  He.updateMatrixWorld(true);She.updateMatrixWorld(true);
+
+  /* === 2. ZERO-SPIN ANTI-COLLISION GARLAND EXCHANGE === */
+  updateGarlandAndHands(g1,She,He,k1,p,t);
+  updateGarlandAndHands(g2,He,She,k2,p,t);
+
+  /* === 3. BEAT A (0.565..0.705): MARUTI PLACES DIAMOND RING ON KAVERI'S LEFT RING FINGER === */
+  const aLift=smoother(p,.605,.640),aSlide=smoother(p,.640,.674),aRel=smoother(p,.676,.698);
+  if(beatA>.001){
+    /* Kaveri presents her Left hand cleanly at y=1.50 (forearm-aligned, ZERO wrist snap!) */
+    solveArmIK(She,She.arms[1],_v7.set(.18,1.50,1.88),_v8.set(.65,-.5,-.55),beatA);
+    She.updateMatrixWorld(true);
+    getForearmDirW(She.arms[1],_vFa);_vFa.y*=.25;_vFa.normalize();
+    orientHandWorld(She.arms[1],_vFa,_vBack.set(0,.85,.52),beatA);
+    setHandPose(She.arms[1],.05,beatA,0);
+
+    /* Kaveri's Right hand rests neatly at her side */
+    solveArmIK(She,She.arms[0],_v7.set(.44,1.28,1.62),_v8.set(-.6,-.5,-.6),beatA);
+
+    /* Maruti's Left hand gently cradles underneath Kaveri's wrist (forearm-aligned) */
+    solveArmIK(He,He.arms[1],_v7.set(.12,1.41,1.82),_v8.set(.6,-.6,-.5),beatA);
+    He.updateMatrixWorld(true);
+    getForearmDirW(He.arms[1],_vFa);_vFa.y*=.3;_vFa.normalize();
+    orientHandWorld(He.arms[1],_vFa,_vBack.set(0,-.80,.60),beatA);
+    setHandPose(He.arms[1],.18,0,0);
+
+    /* Compute UNIFIED ring position -> 2-step forearm-aligned wrist solve (wrist bend <= 18 deg!) */
+    She.updateMatrixWorld(true);
+    She.arms[1].ringTip.getWorldPosition(_v7);
+    She.arms[1].ringBase.getWorldPosition(_v8);
+    _vRg.copy(thaliRg1).lerp(_v7,aLift);
+    _vRg.y+=Math.sin(aLift*Math.PI)*.06;
+    _vRg.lerp(_v8,aSlide);
+
+    /* Step 1: estimate forearm direction toward ring */
+    _v10.copy(_vRg).add(_v11.set(-.10,.05,.02));
+    solveArmIK(He,He.arms[0],_v10,_v11.set(-.7,-.5,-.55),beatA);
+    He.updateMatrixWorld(true);
+    getForearmDirW(He.arms[0],_vFa);_vFa.y-=.10;_vFa.normalize();
+
+    /* Step 2: compute exact wrist position from forearm-aligned hand quaternion -> 0.0mm ring gap & straight natural wrist! */
+    _vBack.set(0,.85,.52);
+    pinchToWristOffset(He.arms[0],_vFa,_vBack,_v9);
+    _v10.copy(_vRg).add(_v9);
+    _v10.x-=.08*aRel;_v10.y+=.03*aRel;_v10.z+=.03*aRel;
+
+    solveArmIK(He,He.arms[0],_v10,_v11.set(-.7,-.5,-.55),beatA);
+    He.updateMatrixWorld(true);
+    orientHandWorld(He.arms[0],_vFa,_vBack,beatA);
+    setHandPose(He.arms[0],.12,0,smoother(p,.595,.610)*(1-aRel));
+  }
+
+  /* === 4. BEAT B (0.720..0.862): KAVERI PLACES GOLD RING ON MARUTI'S RIGHT RING FINGER === */
+  const bLift=smoother(p,.760,.795),bSlide=smoother(p,.795,.829),bRel=smoother(p,.831,.854);
+  if(beatB>.001){
+    /* Maruti presents his Right hand cleanly at y=1.50 (forearm-aligned, ZERO wrist snap!) */
+    solveArmIK(He,He.arms[0],_v7.set(-.18,1.50,1.88),_v8.set(-.65,-.5,-.55),beatB);
+    He.updateMatrixWorld(true);
+    getForearmDirW(He.arms[0],_vFa);_vFa.y*=.25;_vFa.normalize();
+    orientHandWorld(He.arms[0],_vFa,_vBack.set(0,.85,.52),beatB);
+    setHandPose(He.arms[0],.05,beatB,0);
+
+    /* Maruti's Left hand rests naturally by his side */
+    solveArmIK(He,He.arms[1],_v7.set(-.44,1.28,1.62),_v8.set(.6,-.5,-.6),beatB);
+
+    /* Kaveri's Left hand rests gracefully near her saree waist (NO arm crossing in front of camera!) */
+    solveArmIK(She,She.arms[1],_v7.set(.34,1.28,1.80),_v8.set(.7,-.5,-.5),beatB);
+    She.updateMatrixWorld(true);
+    getForearmDirW(She.arms[1],_vFa);
+    orientHandWorld(She.arms[1],_vFa,_vBack.set(.3,.5,.8),beatB);
+    setHandPose(She.arms[1],.22,0,0);
+
+    /* UNIFIED ring position -> 2-step forearm-aligned wrist solve for Kaveri's Right hand (wrist bend <= 18 deg!) */
+    He.updateMatrixWorld(true);
+    He.arms[0].ringTip.getWorldPosition(_v7);
+    He.arms[0].ringBase.getWorldPosition(_v8);
+    _vRg.copy(thaliRg2).lerp(_v7,bLift);
+    _vRg.y+=Math.sin(bLift*Math.PI)*.06;
+    _vRg.lerp(_v8,bSlide);
+
+    _v10.copy(_vRg).add(_v11.set(.10,.05,.02));
+    solveArmIK(She,She.arms[0],_v10,_v11.set(.55,-.55,-.55),beatB);
+    She.updateMatrixWorld(true);
+    getForearmDirW(She.arms[0],_vFa);_vFa.y-=.10;_vFa.normalize();
+
+    _vBack.set(0,.85,.52);
+    pinchToWristOffset(She.arms[0],_vFa,_vBack,_v9);
+    _v10.copy(_vRg).add(_v9);
+    _v10.x+=.08*bRel;_v10.y+=.03*bRel;_v10.z+=.03*bRel;
+
+    solveArmIK(She,She.arms[0],_v10,_v11.set(.55,-.55,-.55),beatB);
+    She.updateMatrixWorld(true);
+    orientHandWorld(She.arms[0],_vFa,_vBack,beatB);
+    setHandPose(She.arms[0],.12,0,smoother(p,.750,.765)*(1-bRel));
+  }
+
+  /* === 5. GRACEFUL NAMASTE FINALE === */
+  if(namaste>.001){
+    He.updateMatrixWorld(true);She.updateMatrixWorld(true);
+    for(let ai=0;ai<2;ai++){
+      const P=actors[ai][0];
+      _v7.set(0,.34,.30);P.torso.localToWorld(_v7);
+      for(let ri=0;ri<2;ri++){
+        const A=P.arms[ri];
+        _v8.copy(_v7);_v8.x+=A.d*.028;
+        solveArmIK(P,A,_v8,_v9.set(A.d*.85,-.5,-.55),namaste);
+      }
+      P.updateMatrixWorld(true);
+      const sy=Math.sin(P.rotation.y),cy=Math.cos(P.rotation.y);
+      for(let ri=0;ri<2;ri++){
+        const A=P.arms[ri];
+        _v8.set(sy*.25,.96,cy*.25);
+        _v9.set(cy*A.d,0,-sy*A.d);
+        orientHandWorld(A,_v8,_v9,namaste);
+        setHandPose(A,.04,0,0);
+      }
+    }
+  }
+
+  He.updateMatrixWorld(true);She.updateMatrixWorld(true);
+
+  /* === 6. RING 1 & RING 2 SYNCED TO UNIFIED LIFT ARC & COAXIAL FINGER LOCK === */
+  She.arms[1].ringTip.getWorldPosition(_v7);
+  She.arms[1].ringBase.getWorldPosition(_v8);
+  She.arms[1].ringBase.getWorldQuaternion(_qR);
+  if(p<.605){rg1.position.copy(thaliRg1);rg1.quaternion.copy(thaliQ1);rg1.scale.setScalar(1.38)}
+  else if(p<.640){
+    rg1.position.copy(thaliRg1).lerp(_v7,aLift);rg1.position.y+=Math.sin(aLift*Math.PI)*.06;
+    rg1.quaternion.copy(thaliQ1).slerp(_qR,aLift);rg1.scale.setScalar(1.38-.22*aLift);
+  }else if(p<.674){
+    rg1.position.copy(_v7).lerp(_v8,aSlide);rg1.quaternion.copy(_qR);rg1.scale.setScalar(1.16);
+  }else{
+    rg1.position.copy(_v8);rg1.quaternion.copy(_qR);rg1.scale.setScalar(1.16);
+  }
+  const gl1=Math.sin(smoother(p,.662,.705)*Math.PI)*(.85+.25*Math.sin(t*14))+(p>.674?.22+.12*Math.sin(t*5):0);
+  rg1.spark.material.opacity=Math.min(1,gl1);rg1.spark.scale.setScalar(.055+.065*gl1);rg1.spark.material.rotation=t*.9;
+
+  He.arms[0].ringTip.getWorldPosition(_v7);
+  He.arms[0].ringBase.getWorldPosition(_v8);
+  He.arms[0].ringBase.getWorldQuaternion(_qR);
+  if(p<.760){rg2.position.copy(thaliRg2);rg2.quaternion.copy(thaliQ2);rg2.scale.setScalar(1.38)}
+  else if(p<.795){
+    rg2.position.copy(thaliRg2).lerp(_v7,bLift);rg2.position.y+=Math.sin(bLift*Math.PI)*.06;
+    rg2.quaternion.copy(thaliQ2).slerp(_qR,bLift);rg2.scale.setScalar(1.38-.22*bLift);
+  }else if(p<.829){
+    rg2.position.copy(_v7).lerp(_v8,bSlide);rg2.quaternion.copy(_qR);rg2.scale.setScalar(1.16);
+  }else{
+    rg2.position.copy(_v8);rg2.quaternion.copy(_qR);rg2.scale.setScalar(1.16);
+  }
+  const gl2=Math.sin(smoother(p,.818,.862)*Math.PI)*(.85+.25*Math.sin(t*14))+(p>.829?.22+.12*Math.sin(t*5):0);
+  rg2.spark.material.opacity=Math.min(1,gl2);rg2.spark.scale.setScalar(.055+.065*gl2);rg2.spark.material.rotation=-t*.9;
+
+  /* Subtle warm glint light on rings (never washes out hands!) */
+  macroLight.intensity=.20*ringAll;
+}
+
+/* ===== VOLUMETRIC GOLDEN LIGHT SHAFTS & INSTANCED 3D PETALS ===== */
+const ray=new T.ShaderMaterial({
+  transparent:true,depthWrite:false,side:T.DoubleSide,blending:T.AdditiveBlending,
+  vertexShader:vs,fragmentShader:head+'gl_FragColor=vec4(1.,.74,.38,pow(abs(dot(normalize(n),normalize(e))),3.)*u.y*(1.-u.y)*.30);}'
+});
+for(const x of[-2.1,0,2.1]){const c=new T.Mesh(new T.CylinderGeometry(.12,1.25,7.2,18,1,true),ray);c.position.set(x,3.9,-.2);c.rotation.z=x*.08;S.add(c)}
+
+const petCount=lowEnd?75:140;
+const pm=new T.InstancedMesh(new T.CircleGeometry(.068,7),M(0xffffff,.74,0,{side:T.DoubleSide,envMapIntensity:.2}),petCount),ps=[];
+for(let i=0;i<petCount;i++){ps.push([rnd()*16-8,rnd()*9.5,rnd()*18-4,.28+rnd()*.55]);pm.setColorAt(i,new T.Color([0xff8a00,0xd81b4a,0xffd23d,0xfff3d8][i%4]))}
+pm.frustumCulled=false;S.add(pm);
+
+/* ===== ADAPTIVE BLOOM & AUTO-FPS SAFEGUARD FOR LOW-END DEVICES ===== */
+let comp=null;
+if(!lowEnd){
+  try{
+    comp=new T.EffectComposer(R);
+    comp.addPass(new T.RenderPass(S,C));
+    comp.addPass(new T.UnrealBloomPass(new T.Vector2(innerWidth*.5,innerHeight*.5),.34,.40,.95));
+  }catch(e){comp=null}
+}
+
+let isPortrait=innerWidth<innerHeight;
+function size(){
+  const w=innerWidth,h=innerHeight;
+  isPortrait=w<h;
+  R.setPixelRatio(curDPR);
+  R.setSize(w,h,false);
+  if(comp)comp.setSize(w,h);
+  C.aspect=w/h;C.updateProjectionMatrix();
+}
+addEventListener('resize',size);size();
+
+/* ===== CINEMATIC CAMERA KEYFRAMES WITH MACRO HAND ZOOM ===== */
+const K=[
+  [0.00,  0.00, 4.45, 22.5,  0.00, 4.65, -8.0, 48, 66],
+  [0.14,  0.00, 3.15, 13.5,  0.00, 2.55,  0.0, 46, 64],
+  [0.27,  0.00, 2.48,  7.2,  0.00, 1.85,  1.6, 44, 62],
+  [0.36,  0.22, 2.38,  5.5,  0.00, 2.02,  1.67,41, 58],
+  [0.50, -0.22, 2.38,  5.5,  0.00, 2.02,  1.67,41, 58],
+  [0.59, -0.16, 1.68,  3.16, 0.00, 1.42,  1.88,32, 52],
+  [0.64, -0.08, 1.64,  2.76, 0.02, 1.45,  1.88,26, 48],
+  [0.68, -0.04, 1.62,  2.72, 0.02, 1.45,  1.88,25, 46],
+  [0.74,  0.16, 1.68,  3.12, 0.00, 1.42,  1.88,31, 50],
+  [0.80,  0.08, 1.64,  2.76,-0.02, 1.45,  1.88,26, 48],
+  [0.84,  0.04, 1.62,  2.72,-0.02, 1.45,  1.88,25, 46],
+  [0.91,  0.00, 2.68,  8.6,  0.00, 2.25,  0.8, 45, 62],
+  [1.00,  0.00, 3.30, 11.8,  0.00, 2.95, -0.8, 48, 66]
+];
+
+let mx=0,mxSm=0,cp=0,lastMs=0,slowFrames=0,perfChecked=0;
+const curPos=new V(0,4.45,22.5),curLook=new V(0,4.65,-8);
+let curFov=isPortrait?66:48;
+if(!isMobile)addEventListener('pointermove',e=>mx=e.clientX/innerWidth-.5,{passive:true});
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+function sampleCam(p){
+  let i=1;while(i<K.length-1&&p>K[i][0])i++;
+  const A0=K[i-1],A1=K[i],k=smoother(p,A0[0],A1[0]);
+  for(let j=1;j<9;j++)camOut[j-1]=A0[j]+(A1[j]-A0[j])*k;
+  return camOut;
+}
+
+(function loop(ms=0){
+  requestAnimationFrame(loop);
+  if(document.hidden){lastMs=ms;return}
+  const rawDt=(ms-lastMs)/1000||.016;
+  lastMs=ms;
+  const dt=Math.min(.05,Math.max(.001,rawDt));
+  const t=still?0:ms/1000;
+
+  /* Auto-FPS Safeguard: if device drops below 24fps, seamlessly drop Bloom & trim DPR */
+  if(perfChecked<120&&rawDt<.25){
+    perfChecked++;
+    if(rawDt>.042)slowFrames++;
+    if(perfChecked===90&&slowFrames>30){
+      comp=null;
+      if(curDPR>.85){curDPR=.85;size()}
+    }
+  }
+
+  const dampP=1-Math.exp(-dt*6.4);
+  const dampC=1-Math.exp(-dt*7.8);
+  cp+=((window.P||0)-cp)*dampP;
+  mxSm+=(mx-mxSm)*(1-Math.exp(-dt*4.5));
+
+  const c=sampleCam(cp);
+  const macroAmt=smoother(cp,.57,.62)*(1-smoother(cp,.83,.88));
+  const parallaxScale=1-macroAmt*.88;
+  const swayScale=1-macroAmt*.86;
+
+  _v1.set(c[0]+mxSm*1.1*parallaxScale+Math.sin(t*.32)*.24*swayScale,c[1]+Math.cos(t*.42)*.035*swayScale,c[2]);
+  _v2.set(c[3],c[4],c[5]);
+  const tgtFov=isPortrait?c[7]:c[6];
+
+  curPos.lerp(_v1,dampC);
+  curLook.lerp(_v2,dampC);
+  curFov+=(tgtFov-curFov)*dampC;
+
+  C.position.copy(curPos);
+  C.lookAt(curLook);
+  if(Math.abs(C.fov-curFov)>.015){C.fov=curFov;C.updateProjectionMatrix()}
+
+  act(cp,t);
+
+  for(let i=0;i<flamePos.length;i++){
+    const fp=flamePos[i];
+    const flk=Math.sin(t*10.5+i*2.3)*.16+Math.sin(t*16.5+i)*.07;
+    o.position.set(fp[0],fp[1],fp[2]);
+    o.rotation.set(0,0,Math.sin(t*4.5+i)*.07);
+    o.scale.set(fp[3],fp[3]*(1.04+flk),fp[3]);
+    o.updateMatrix();flameIM.setMatrixAt(i,o.matrix);
+  }
+  flameIM.instanceMatrix.needsUpdate=true;
+  aisleLight.intensity=.52+Math.sin(t*8.5)*.06;
+
+  for(let i=0;i<petCount;i++){
+    const pp=ps[i];
+    o.position.set(pp[0]+Math.sin(t*.9+i)*.35,((pp[1]-t*pp[3])%9.5+9.5)%9.5,pp[2]+Math.cos(t*.7+i)*.18);
+    o.rotation.set(t*1.2+i,t*pp[3]*2.2,i*.5);
+    o.scale.setScalar(1);
+    o.updateMatrix();pm.setMatrixAt(i,o.matrix);
+  }
+  pm.instanceMatrix.needsUpdate=true;
+
+  comp?comp.render():R.render(S,C);
+})();
+}catch(e){console.warn('3D unavailable',e)}
+</script></body></html>
